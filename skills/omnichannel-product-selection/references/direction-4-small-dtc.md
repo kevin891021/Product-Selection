@@ -1,10 +1,19 @@
-# D4 小型独立站（≤10 SKU、近 2 年）选品细则
+# D4 全球小型独立站（≤10 SKU、近 2 年）选品细则
 
 ## 目标
 
-找出**近 2 年内创建或首批商品上架**、Shopify（含 `.myshopify.com`）或 WordPress(WooCommerce) 建站、**全站 SKU 数量 ≤ 10** 的网站，记录**域名、网站创建时间、客单价、SKU 数量、预估流量**，作为「轻 SKU、单品/少品打法」的实证样本；统一收尾判断这些产品在独立站中的销售体量我们能不能入局、从哪个方向入局并成长起来的可能性比较大。
+**全球范围**（禁止只跑美国或单一 `.myshopify.com` 索引），找出**近 2 年内创建或首批商品上架**、Shopify（含 `.myshopify.com`）或 WordPress(WooCommerce) 建站、**全站 SKU 数量 ≤ 10** 的网站，记录**域名、国家/地区、网站创建时间、客单价、SKU 数量、预估流量**，作为「轻 SKU、单品/少品打法」的实证样本；统一收尾判断这些产品在独立站中的销售体量我们能不能入局、从哪个方向入局并成长起来的可能性比较大。
 
 **时间窗口**：以运行日往前推 2 个自然年（如 2026-12-23 运行 → `2024-12-23 ~ 2026-12-23`）。窗口内判定看「创建时间」或「首批商品上架时间」二者之一；两者并列记录，不混为一个字段。
+
+## 全球 Top100 全量核验（强制，不可跳过）
+
+用户指定来源 `https://sellercenter.io/top-shopify-stores/cn`（页面标注「最近更新: 2026-12-22，数据每日更新」）：
+
+1. **解析全量 100 条**：HTML 表格只渲染第一页 20 行，分页是前端 `pageChange()` 实现；完整 100 条在页面内嵌 `const dataList = [...]` 中，字段含 `address`（域名）、`title`、`full_country`、`category_name`、`monthly_visit`、`month_order_num`（页面表头「月销售额 / Monthly Sales」，第三方估算）、`social_link`。用 `json.JSONDecoder().raw_decode()` 从 `[` 起解析，勿用正则截断。
+2. **逐站核验**：对 100 个域名全部跑 `/products.json?limit=250`，记录产品数、变体数、变体均价、最早商品创建日，与原榜单字段并列，输出独立 Sheet `D4-全球Top100全量核验` + 可复算 CSV。
+3. **实测基准（2026-12-23）**：100 站覆盖 17 国（美国58、英国8、印度7、澳洲5、日本4、加拿大4、巴基斯坦3、法国2等）；63 站可读、37 站 403/404/超时/区域限制标「待补」；可读站产品数 >250 共33、51~250 共21、11~50 共8、0 共1（最小可读 82e.com 15 SKU，uk.gear.blizzard.com 返回 0 产品为空壳）。**有效 ≤10 SKU = 0**。因此该榜单是全球头部大站榜，只能作全球覆盖基准与发现入口，小 SKU 主榜必须另走补充发现路径。
+4. **榜单月销售额口径**：`month_order_num` 为第三方估算，页面未说明算法，与 `monthly_visit` 一并列原始值供横向参考，不作为真实营收；部分站访问低而销售估值高，引用须谨慎。
 
 ## 店铺来源渠道（用户指定，必须覆盖）
 
@@ -13,14 +22,15 @@
 | `https://storeleads.app/reports/shopify/US/top-stores` | 美国 Shopify 店铺发现、创建时间交叉验证 | 免费 Top5 为 Barnes & Noble / EA / Levi's / Wendy's / QVC 等大站，不含 SKU 数；仅作发现与验证来源，不直接当 ≤10 SKU 样本池 |
 | `https://sellercenter.io/top-shopify-stores/cn` | 全球 Top100 Shopify 站发现 | 公开月浏览量与社媒，不含 SKU 数与创建时间；仅作发现来源 |
 | 搜索 `.myshopify.com` | 直接命中未绑自定义域名的轻量站 | `site:*.myshopify.com`、`"powered by shopify" + 类目词`、`inurl:/products/ "myshopify"`；需逐个用公开接口核验，含大量演示/测试站 |
-| AdLibrarySpy 店铺档案 / GemPages 单品店榜单 | 主力发现路径：广告在投 + 创建时间（DNS+WHOIS 启发式）+ SimilarWeb 月访问 | 有 Cloudflare 与限流，遇 `Busy, please retry in 30 seconds.` 即停止重复请求，改用已检索快照；缺失一律「待补」，不写 0 |
+| AdLibrarySpy 店铺档案 / GemPages 单品店榜单 | 主力发现路径：广告在投 + 创建时间（DNS+WHOIS 启发式）+ SimilarWeb 月访问 | 有 Cloudflare 与限流，遇 `Busy, please retry in 30 seconds.` 或 403 即停止重复请求，改用已检索快照；缺失一律「待补」，不写 0 |
+| 全球单品店榜单与公开案例 | Omnisend `20 best one-product Shopify stores (2026)`、GemPages `22 Best One Product Shopify Store Examples in 2026`、Shopify Blog `15 Single-Product Website Examples`、SiteBuilderReport `21 Inspiring Examples (2026)`，及品牌/代理商公开 Shopify/Google Ads 报表案例 | 榜单中不少站已扩至 >10 SKU，必须逐一用 products.json 复核；公开案例可拿第一方销售额/订单数，优先级高于流量代理 |
 | D1/D2/D3 候选反向找站 | 从众筹 / 亚马逊 / 广告候选反查品牌独立站 | 与前三方向形成交叉验证 |
 
-每个候选域名必须记录「店铺来源渠道」与「建站平台」，不得只给域名不给出处。
+每个候选域名必须记录「店铺来源渠道」「建站平台」与「国家/地区」，不得只给域名不给出处；主榜须体现跨区域覆盖（北美、大洋洲、欧洲、拉美/亚洲等），不得退化成美国单国样本。
 
 ## 核心列（不可省略）
 
-**域名、网站创建时间、客单价、SKU 数量、预估流量**。
+**域名、国家/地区、网站创建时间、客单价、SKU 数量、预估流量**。
 
 附加列：流量月份与来源、店铺/品牌、主营类目、店铺来源渠道、建站平台、变体数、价格下限、价格上限、客单价口径、在投 Meta 广告、近2年窗口判定、独立站销售情况、销售体量估算、置信度、可入局判定、入局方向、成长可能性、备注/待补、产品链接、月销代理下限USD、月销代理上限USD。
 
@@ -39,7 +49,7 @@
 
 1. 有公开披露（Shopify 案例、统计插件、公开访谈）→ 直接引用并记来源，标「高/中」。
 2. 无公开数据 → 用 `products.json` 变体均价估算，标「**非真实 AOV；变体均价估算（中低置信）**」；不得把商品均价写成真实客单价。
-3. 非 USD 站 → 客单价栏写「待补（原币）」，并记原币价格区间，不擅自按未核实汇率折算。
+3. 非 USD 站 → 先读首页 `og:price:currency` 或 JSON-LD `"currency"` 核实原币（ARS/PKR/EUR/AUD/NZD 等），客单价栏写「待补（原币；均值 X 原币）」，**绝不把原币数字当作美元或按未核实汇率折算**。2026-12-23 曾把 `caadrl.com` 的 50.20 EUR 误记 $50.27、`pixelmug.com` 的 139.20 AUD 误记 $139.20，并把 `aqualo.store` 的 51,653.64 ARS 误判为异常高价，均已在 15:10 全球版纠正。
 4. 价格缺失 → 填价格区间，客单价栏写「待补」。
 
 ## 预估流量口径
@@ -47,6 +57,7 @@
 - 优先采用 AdLibrarySpy 展示的 SimilarWeb **精确域名月访问**，必须同时标注**月份与环比**（例：`约301万（SimilarWeb 2026-10，+44%）`）。
 - 不得把社媒粉丝、广告条数、页面浏览量当作流量；广告条数另设「在投 Meta 广告」列。
 - **未测得一律填「待补」，绝不写 0**；同时记录受限来源（Cloudflare / 限流 / 未收录）。
+- 若品牌或代理商公开第一方 Shopify/Google Ads 报表（如 Bahtana 3,066 单 / $130,749、SKINNICA $209K / 300+ 单），可直接写入「销售体量估算」并标「高置信（第一方披露）」，优先级高于流量代理；同时必须写明口径（累计或区间、统计截止日、是否含广告归因、收入不等于利润）。
 
 ## 销售体量代理指标与月销代理公式
 

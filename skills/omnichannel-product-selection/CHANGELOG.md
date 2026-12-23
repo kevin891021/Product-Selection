@@ -1,5 +1,14 @@
 # 版本记录 — omnichannel-product-selection
 
+## 1.2.0（2026-12-23）
+
+- D4 升级为**全球口径**（用户指出 14:49 批次偏美国，要求统计全球并按 2026-12-22 更新的 Sellercenter 全球 Top100 重抓）：
+  - 核心列增加「国家/地区」，变为「域名、国家/地区、网站创建时间、客单价、SKU 数量、预估流量」，主榜须体现跨区域覆盖，不得退化成美国单国样本。
+  - 强制对 Sellercenter 全球 Top100 逐站跑 `/products.json?limit=250` 全量核验，独立输出 `D4-全球Top100全量核验` Sheet；固化「解析内嵌 `const dataList` 全 100 条（HTML 表格仅渲染 20 行）」与 `month_order_num`「月销售额」第三方估算口径。
+  - 记录 2026-12-23 实测基准：100 站覆盖 17 国、63 可读、37 不可读、有效 ≤10 SKU = 0（最小可读 15 SKU，唯一命中为 0 产品区域空壳），明确 Top100 只能作全球覆盖基准与发现入口，小 SKU 主榜须叠加全球单品店榜单（Omnisend / GemPages / Shopify Blog / SiteBuilderReport）、公开案例、AdLibrarySpy、`.myshopify.com` 与 D1–D3 反向找站。
+  - 固化非 USD 币种校验：读首页 `og:price:currency` / JSON-LD 原币，客单价写「待补（原币；均值 X 原币）」，不擅自折算 USD；记录并纠正 caadrl.com(EUR)、pixelmug.com(AUD)、aqualo.store(ARS) 上一轮口径错误。
+  - 固化第一方披露销售额的使用优先级与口径要求（Bahtana / SKINNICA 案例），收入不等于利润。
+
 ## 1.1.0（2026-12-23）
 
 - D4 规则扩展（按用户要求，不漏项）：

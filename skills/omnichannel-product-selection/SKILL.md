@@ -1,6 +1,6 @@
 ---
 name: omnichannel-product-selection
-version: 1.1.0
+version: 1.2.0
 display_name: 全渠道选品与独立站入局评估
 display_name_en: Omnichannel Product Selection & DTC Entry Assessment
 description: 按四条固定方向（众筹平台、亚马逊热销增长、Google/Meta 长期投流、10 SKU 以内小型独立站）定期抓取真实数据，分析产品在 Shopify/WordPress 等独立站的销售情况、体量、是否可入局与入局方向，输出 Excel 并按「日期+时间+选品方向」标题推送到 kevin891021/Product-Selection。用于跨境独立站选品、机会交叉验证与进入路径判断；不用于直接跟款、编造销量或给出无成本依据的盈利承诺。
@@ -20,7 +20,7 @@ agent_created: true
 | D1 众筹 | 15 个众筹平台（见 `references/direction-1-crowdfunding.md`），含新发现平台补入 | 分平台 × 近 6 个月 / 近 12 个月 × 众筹金额 TOP10 / 支持人数 TOP10 | 日期、产品、类目、众筹金额、产品链接 |
 | D2 亚马逊 | 每年热销榜 + 近 6 个月销量增长 | 增长最快 TOP10 | 日期、产品、类目、预估销售额、产品链接 |
 | D3 长期广告 | Google Ads Transparency Center、Meta Ad Library | 近 5 年持续投流的产品 | 日期、产品、类目、预估销售额、产品链接 |
-| D4 小型独立站 | Storeleads US Top Stores、Sellercenter CN Top100、`.myshopify.com` 搜索、WooCommerce 站点（含 AdLibrarySpy/GemPages 补充） | **近 2 年**创建或首批商品上架、全站 SKU ≤ 10 的网站 | 域名、网站创建时间、客单价、SKU 数量、预估流量 |
+| D4 小型独立站 | **全球范围**：Sellercenter 全球 Top100、Storeleads US Top Stores、`.myshopify.com` 搜索、全球单品店榜单与案例、WooCommerce 站点 | **近 2 年**创建或首批商品上架、全站 SKU ≤ 10 的网站 | 域名、国家/地区、网站创建时间、客单价、SKU 数量、预估流量 |
 
 **四条方向共用同一道收尾分析**：这些产品目前有没有在独立站（Shopify / WordPress / 其它独立站平台）销售；独立站销售体量我们能不能入局；从哪个方向入局、成长起来的可能性更大。判断方法见 `references/entry-analysis.md`。
 
@@ -48,7 +48,11 @@ agent_created: true
 
 采集顺序建议：D1 → D2 → D3 → D4。前三个方向先产出候选产品池，D4 再与候选池做交叉比对；D4 本身也是独立候选来源。
 
-D4 店铺来源必须覆盖用户指定渠道：`https://storeleads.app/reports/shopify/US/top-stores`、`https://sellercenter.io/top-shopify-stores/cn`、搜索 `.myshopify.com`；免费榜单若不提供 SKU 数/创建时间，则作为发现与交叉验证来源，主力核验路径改用 AdLibrarySpy 店铺目录、GemPages 单品店榜单、D1–D3 反向找站与公开 `/products.json`，并把实际覆盖与受限情况写进「说明与待补」。
+D4 必须按**全球口径**执行，禁止只围绕美国或单一 `.myshopify.com` 索引取样本：
+
+- 必须覆盖用户指定渠道：`https://sellercenter.io/top-shopify-stores/cn`（**全球 Top100**，先解析页面内嵌 `const dataList` 拿全 100 条及国家/月访问/月销售额，不要只抓第一页 20 行）、`https://storeleads.app/reports/shopify/US/top-stores`、搜索 `.myshopify.com`。
+- **Sellercenter 全球 Top100 必须逐站跑 `/products.json?limit=250` 全量核验并单列一张 Sheet**。2026-12-23 实测：100 站中 63 可读、≤10 SKU 有效样本 = 0（最小可读 15 SKU，唯一命中为 0 产品区域空壳），证明它是全球头部大站榜，只能作全球覆盖基准与发现入口，**不能当小 SKU 候选池**；小 SKU 主榜须叠加全球单品店榜单（Omnisend / GemPages / Shopify Blog / SiteBuilderReport）、公开建站与投放案例、AdLibrarySpy 店铺目录、D1–D3 反向找站与 `.myshopify.com` 索引构建。
+- 主榜必须标注「国家/地区」并保证跨区域覆盖（北美、大洋洲、欧洲、拉美/亚洲等），不得把非 USD 站点按未核实汇率折算成美元；实际覆盖与受限情况写进「说明与待补」。
 
 ### 第 2 步：独立站销售与入局分析
 

@@ -6,7 +6,7 @@
 
 **最新批次**：`selections/2026-12-23-1510/` — D4 全球 Shopify ≤10 SKU 小站（近 2 年，含 Sellercenter 全球 Top100 全量核验 + 16 站全球主榜，覆盖美/澳/新/德/阿根廷/巴基斯坦等）。此前批次：`selections/2026-12-23-1449/` — D4 Shopify ≤10 SKU 小站首版（偏美国样本，已被 1510 全球版取代）；`selections/2026-12-23-1414/` — D3 Google / Meta 近 5 年持续投流 TOP10；`selections/2026-12-23-1408/` — D2 亚马逊近 6 个月增长 TOP10；`selections/2026-12-23-1400/` — D1 众筹平台四张 TOP10 榜。
 
-**选品规则技能**：`skills/omnichannel-product-selection/`（v1.1.0，分发包 `skills/omnichannel-product-selection-v1.1.0.zip`），固化 D1 众筹 / D2 亚马逊增长 / D3 Google+Meta 长期投流 / D4 近 2 年 ≤10 SKU 小型独立站（域名、网站创建时间、客单价、SKU 数量、预估流量）四条方向与统一入局分析、Excel 列契约、GitHub 推送规范。
+**选品规则技能**：`skills/omnichannel-product-selection/`（v1.2.0，分发包 `skills/omnichannel-product-selection-v1.2.0.zip`），固化 D1 众筹 / D2 亚马逊增长 / D3 Google+Meta 长期投流 / D4 **全球**近 2 年 ≤10 SKU 小型独立站（域名、国家/地区、网站创建时间、客单价、SKU 数量、预估流量 + Sellercenter 全球 Top100 全量核验）四条方向与统一入局分析、Excel 列契约、GitHub 推送规范。
 
 ## 目录规范
 
