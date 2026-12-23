@@ -29,11 +29,32 @@
 
 淘汰：XGIMI AURA 3 / Flipper One（品牌与资本门槛）、桌面 UV/CNC 整机（Anker/xTool/拓竹已占）、DogVibe（AVSAB 争议+低价红海）、Rollaway（箱包红海）、桌游/IP 等。
 
+## 近2年 × 独立站稀缺交叉筛选（2024-12-23~2026-12-23）
+
+检索 29 个近2年高金额项目，逐一核对 Shopify/WooCommerce 第三方独立站、品牌官方店与 Amazon 正规在售情况，剔除已铺开项目（Oasis 沙画桌、UGREEN NAS、Peak Design Roller Pro、Cosmere RPG、JetKVM、Lymow One 等）。
+
+高稀缺代表（仅官方独立站/众筹预售，无第三方独立站或 Amazon 正规在售）：
+
+| 产品 | 众筹额 | 平台 | 独立站供给核对 |
+|---|---|---|---|
+| Photon Matrix 便携激光灭蚊器 | $2.7M | Indiegogo | 仅官方店+IGG；官方公示21个仿冒站；Class 4 激光合规风险高 |
+| The Smith Blade 21合1钛合金刀 | $11.23M | Kickstarter | 仅 Hacksmith 官方 Shopify 店；IP与粉丝强绑定 |
+| Petal & Wonder Blocks 自然观察站 | $2.49M | Kickstarter | 仅 experiencewonder.com 官方预售 |
+| CODE27 3D AI陪伴舱 | $1.67M | Kickstarter | 仅 code27.com/.co 官方；依赖订阅与IP授权 |
+| Metroboard 实时地铁地图 | $1.01M | Kickstarter | 仅 designrules.co；依赖城市交通实时API授权 |
+| Tiiny AI Pocket Lab | $3.07M | Kickstarter | 仅 tiiny.ai 官方；芯片供应与交付待核 |
+| iGarden Swim Jet X | $3.43M | Kickstarter | 众筹独家预订；夹装泳池推进器供给空白 |
+| HALO-5 / T1R Range / Sphinx / PetyPot / PixelMug | $0.30M~$6.7M | Kickstarter | 各自细分仅官方渠道在售 |
+
+**口径提醒**：仅官方独立站在售既可能是渠道空白，也可能是专利/IP/安全合规/重货售后壁垒；众筹金额只验证需求强度，不等于盈利能力。
+
 ## 文件
 
 - `众筹选品_2026-12-23.xlsx` — 汇总 / 近1个月TOP / 近3个月TOP / 近6个月TOP / 说明与待补
 - `众筹选品_参考判断_2026-12-23.xlsx` — 结论与门槛 / 首选证据卡 / 零售竞品对照 / 候选评估与淘汰 / 单位经济模板 / 来源与口径（18 个公式校验通过）
+- `众筹选品_近2年独立站稀缺_2026-12-23.xlsx` — 汇总 / 近6个月TOP / 近1年TOP / 近2年TOP / 已铺开对照 / 说明与待补（91 个公式校验通过）
 - `data/` — 源数据 CSV（可复算）
+- `data_2year/` — 近2年交叉筛选源数据 CSV（可复算）
 
 ## 待核 / 待补
 

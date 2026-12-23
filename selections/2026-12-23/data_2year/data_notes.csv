@@ -1,0 +1,14 @@
+﻿项目,内容
+统计说明,检索日2026-12-23；数据取自项目页、平台官方更新、官方新闻稿与公开媒体报道；只登记可核实数字；未取得精确日期/金额/链接的一律标「待补」或给出区间与置信度；不编造
+时间窗口,近2年=2024-12-23~2026-12-23；近1年=2025-12-23~2026-12-23；近6个月=2026-06-23~2026-12-23；三层为嵌套窗口；按项目结束日归属，无精确日按当月15日近似并在日期备注标注
+汇率口径,HKD→USD 0.1276；GBP→USD 1.2995；EUR→USD≈1.12；JPY→USD 0.0062；美元项目按原值；欧元项目The Witcher: Legacy €10.38M为官方更新口径，折算仅供横向比较
+置信度定义,高=平台项目页或官方更新明确金额；中高=官方新闻稿与媒体一致或公开榜单口径；中=单一来源快照/仍在众筹中/区间估算；待补=关键字段未取得
+独立站稀缺等级定义,高=仅品牌官方Shopify/WooCommerce站或众筹预售在售，未检索到第三方独立站或Amazon正规在售；中高=官方站+联盟/少量经销商；中=官方站+部分第三方或已有强对标品牌；低-对照=Amazon与独立站已多品牌铺开（属排除项）
+核对方法,对每个候选检索「产品名+ buy / shopify / official store / Amazon」；核查官方独立站是否存在、是否有第三方独立站或Amazon正规listing、是否存在仿冒站；仿冒/未授权站不计入正规供给；结果记入「独立站供给核对与判断」列
+关键口径提醒,Photon Matrix官方公示21个仿冒/未授权站，正规渠道仅Indiegogo与store.photonmatrixlab.com；Everpan官方收官€2520094与BackerRock快照€2581351不一致；CODE27与Photon Matrix、XbotGo Falcon、BB-777均存在多个时间快照金额，引用须注明来源
+平台覆盖,本轮主要覆盖Kickstarter与Indiegogo及Gamefound/BackerKit；Makuake/Wadiz/MYFEEL/Mystartr/Fueladream/Ulule/KissKissBankBank/Startnext/Pozible/Crowdfunder(UK)近2年高金额项目与独立站供给对照不足，沿用上期「待补」不编造；KissKissBankBank众筹业务已于2024年底并入Ulule
+风险提示,众筹金额反映需求验证强度而非盈利能力；「仅官方独立站在售」既可能是渠道空白也可能是专利/IP/安全合规/重货售后壁垒；Photon Matrix涉及Class 4激光安全争议；HALO-5/ToolDance/SnowPod等整机交付与售后风险未验证
+待补清单1,ToolDance X1 / HeyGears G1X / SnowPod / Morpho 的精确收官日、支持人数与Kickstarter项目页原始链接
+待补清单2,The Smith Blade / CODE27 / XbotGo Falcon / BB-777 / Laundry Chair / xTool Apparel Printer / Weighted Wonders 的Kickstarter/BackerKit项目页原始链接
+待补清单3,Photon Matrix 精确收官日与最终金额（媒体区间$2.5M~2.7M）；Everpan与Misenware的独立站第三方分销情况
+待补清单4,Makuake/Wadiz及欧洲小众平台近2年单项目排行与独立站供给核对；各项目实测退货率与landed cost
