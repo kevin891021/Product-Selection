@@ -6,8 +6,10 @@
 
 ```
 selections/<YYYY-MM-DD>/
-├── 众筹选品_<YYYY-MM-DD>.xlsx   # 选品主表（汇总 + 近1/3/6个月TOP + 说明与待补）
-└── data/                        # 可复算的源数据 CSV
+├── 众筹选品_<YYYY-MM-DD>.xlsx         # 选品主表（汇总 + 近1/3/6个月TOP + 说明与待补）
+├── 众筹选品_参考判断_<YYYY-MM-DD>.xlsx # 参考选品判断（门槛/证据卡/零售竞品/淘汰/单位经济模板/来源）
+├── README.md                          # 本期结论摘要与待核清单
+└── data/                              # 可复算的源数据 CSV
     ├── data_1month.csv
     ├── data_3month.csv
     ├── data_6month.csv
