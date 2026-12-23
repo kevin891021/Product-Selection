@@ -10,7 +10,7 @@
 2. `D1-众筹6月金额TOP10` / `D1-众筹6月支持数TOP10` / `D1-众筹12月金额TOP10` / `D1-众筹12月支持数TOP10`：每张表内按平台分组、每组平台内排名 1~10（带筛选器，可按平台与排名切片）。
 3. `D2-亚马逊增长TOP10`：核心列 + 增长依据与预估口径。
 4. `D3-长期广告TOP10`：核心列 + 投放证据链与持续时长口径。
-5. `D4-小SKU独立站`：核心列 + 客单价口径与 SKU 校验方式。
+5. `D4-小SKU独立站`：核心列（含网站创建时间、预估流量）+ 客单价口径、SKU 校验方式、创建时间双证据与月销代理；另设 `边界对照与异常站` Sheet 单列排除样本。
 6. `入局评估`：汇总四方向候选的四门槛判定、可入局结论、入局方向与成长可能性。
 7. `说明与待补`：窗口定义、汇率与日期、估算公式、受限平台/站点清单、口径差异、待补项。
 
@@ -19,7 +19,7 @@
 - D1：日期、产品、类目、众筹金额、产品链接
 - D2：日期、产品、类目、预估销售额、产品链接
 - D3：日期、产品、类目、预估销售额、产品链接
-- D4：域名、客单价、SKU 数量
+- D4：域名、网站创建时间、客单价、SKU 数量、预估流量
 
 所有方向统一追加：独立站销售情况、销售体量估算、置信度、可入局判定、入局方向、成长可能性、备注/待补。
 
@@ -44,7 +44,7 @@ node "C:/Users/Administrator/.workbuddy/plugins/cache/workbuddy-builtin/workbudd
   - 标题中的日期+时间取本批次实际抓取/生成时间，方向写清本次跑了哪几条。
 - 目录结构：`selections/<YYYY-MM-DD-HHMM>/` 下放 `全渠道选品_<YYYY-MM-DD-HHMM>.xlsx`、`README.md`、`data/`（源 CSV/JSON），必要时按方向分子目录。
 - 同步更新仓库根 `README.md` 的批次索引表（新增一行：批次、方向、文件、核心结论、待补）。
-- 用 `gh` CLI 提交推送（Git Bash / PowerShell 均可；若 `git clone` 卡住，改用 `gh api repos/.../contents` Contents API 上传二进制文件）。
+- 用 `gh` CLI 提交推送（Git Bash / PowerShell 均可；若 `git clone` 卡住或 HTTPS `git push` 遇代理 502 / Empty reply，改用 `gh api` 的 Contents API 或 Git Data API：blob → tree → commit → `PATCH git/refs/heads/main`，一次提交完成，标题格式不变）。
 - 推送后核对：`git log --oneline -3` 或 `gh api repos/kevin891021/Product-Selection/commits?per_page=3` 确认标题格式与远端文件清单。
 
 ## 四、交付展示
