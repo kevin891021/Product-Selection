@@ -1,0 +1,23 @@
+﻿项目,内容
+统计说明,数据取自公开报道与平台项目页快照（检索日2026-12-23）；只登记检索到的真实数字，未取得的标「待补」或「待核」
+时间窗口,近1个月=2026-11-23~12-23；近3个月=2026-09-23~12-23；近6个月=2026-06-23~12-23；窗口按项目结束日（众筹中项目按上线日）归属
+汇率口径,HKD→USD 0.1276；GBP→USD 1.2995（Google Finance 2026-12-07）；EUR→USD≈1.12（ECB 2026-11-02）；Nemesis €13.23M 用 BoardGameWire 换算约US$1480万；JPY/KRW 按报道披露美元数
+置信度定义,高=平台项目页或官方新闻稿明确金额；中高=两家以上媒体一致；中=单一来源快照或仍在众筹中；待补=链接/精确日期未取得
+Kickstarter,已覆盖：2026 年度头部项目（AURA 3 $31.3M、Flipper One $27.96M、ToolDance X1 $22.65M、HeyGears G1X $18.52M 等）
+Indiegogo,已覆盖：Creality SPARKX i8 $5.75M（IGG 3D打印品类历史第一）
+Gamefound,已覆盖：Nemesis: Legacy €13.23M（桌游史冠）、Arkham Horror Remastered $5.86M、Scoundrels
+BackerKit,部分覆盖：Dungeon Crawler Carl（2026-05，$13.3M，BackerKit历史最大）不在近6个月窗口内；Thief: Pulse of Promise 约$19.5万（2026-10）金额较小未入榜
+Makuake,已覆盖：XGIMI Elfin Flip 4K ¥9.347亿（平台历史第一）、cado 加湿器、CREATULIZE 除螨机器人；Rokid AI眼镜¥6.367亿收官于2026-05-30，不在近6个月窗口
+Wadiz,部分覆盖：近一年头部为 UGREEN NAS 约23.9亿韩元、XGIMI 4K投影约14.1亿韩元（2025-10~2026-09区间，精确结束日未取得，待补）；12月为年度企划展（Blackbird/From Santa）无单项目大额数据
+MYFEEL,部分覆盖：HHCOM 女性科技 NT$332,895（3330%达成，2026年）为可查代表项目，金额量级小未入 TOP 榜
+Mystartr,待补：本轮检索未取得近6个月可核实的高金额项目数据
+Fueladream,待补：本轮检索未取得近6个月可核实的高金额项目数据
+Ulule,待补：平台累计86849个获资助项目/€5.77亿（与KissKissBankBank合并口径），未取得近6个月单项目排行
+KissKissBankBank,待补：2024年底众筹业务已并入 Ulule，独立数据缺失
+Startnext,待补：平台累计€167.6M/19170项目，未取得近6个月单项目排行
+Pozible,部分覆盖：The Black Wreath 音乐场地保卫项目筹得 A$100万+（新目标A$1111111进行中），日期待核
+Crowdfunder（UK）,待补：本轮检索未取得近6个月可核实的高金额项目数据
+待核清单1,XGIMI AURA 3 精确收官日（介于2026-10底与12月初）
+待核清单2,Flipper One 精确收官日（2026-12）
+待核清单3,SnowPod 当前累计额仍在上涨，需以项目页最终数为准
+待核清单4,Wadiz/Makuake/Wadiz韩国项目韩元日元金额的美元换算以报道口径为准，可能有±5%误差
