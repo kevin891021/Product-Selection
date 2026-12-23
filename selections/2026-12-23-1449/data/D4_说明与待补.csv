@@ -1,0 +1,14 @@
+﻿项目,内容
+运行时间,2026-12-23 14:49
+近2年窗口,2024-12-23 ~ 2026-12-23（近2年创建或首批商品上架）；同时看店铺 Created（ALS/Storeleads DNS+WHOIS 近似）与 products.json 最早商品 created_at（日精度）
+用户指定来源1核验,"https://storeleads.app/reports/shopify/US/top-stores：2026-12-18 更新，美国 1,419,438 家 Shopify 店；免费 Top5 均为 Barnes & Noble、EA、Levi's、Wendy's、QVC 等大站，不含 SKU 数、创建时间仅近似，无法直接筛 ≤10 SKU。其「New Shopify Stores」与地区/类目/App 免费页可补创建时间，作为交叉验证源。"
+用户指定来源2核验,https://sellercenter.io/top-shopify-stores/cn：2026-12-22 更新，全球 Top100 Shopify 站，仅公开月浏览量与社媒，不含 SKU 数与创建时间，头部如 Ign/Gymshark/Stanford 亦非小站；作为店铺发现入口，不单独作为 ≤10 SKU 证据。
+主力发现路径,AdLibrarySpy 公开店铺目录（https://adlibraryspy.com/zh/stores，含 Created、SimilarWeb 月访问、商品数、Meta 广告）+ site:*.myshopify.com 公开索引 公开索引 + GemPages 单品店榜单 + D1/D2/D3 已核实候选反向找站。
+SKU 核验口径,以 https://<domain>/products.json?limit=250 返回 products 数组长度为准（产品 SKU 数，非变体数），另记录 variants 总数；本轮共核验候选 64 个域名，接口可读 44 个，其中 ≤10 SKU 共 20 个，近2年主榜 12 个、边界对照 4 个、其余为重复镜像或窗口外样本。
+创建时间口径,两层证据并列：① AdLibrarySpy/Storeleads 的 Created（DNS+WHOIS 启发式，月精度，非 Shopify 后台开户日）；② products.json 最早商品 created_at（日精度，代表公开上架下限）。两者不一致时如实并列，不取单一值冒充精确开店日。
+预估流量口径,优先引用 AdLibrarySpy 展示的 SimilarWeb 精确域名月访问（标注月份与环比）；未测得流量一律填「待补」，绝不写 0 或编造。SimilarWeb 为面板估算，方向可靠、绝对值非后台真实访问。
+客单价口径,独立站真实 AOV 不公开。本表按 products.json 全站变体价格均值估算，明确标「非真实AOV」与中低置信；非 USD 站（aqualo.store 阿根廷比索、voltrax.store 巴基斯坦卢比）与异常报价站标「待补（原币）」，不臆造汇率折算。
+销售体量代理公式,"Z/AA 列「月销代理区间」= 预估月流量 × 1.2%（DTC 中位转化率代理假设）× 客单价估算 × [0.7, 1.3]；仅在流量与客单价均为数字时计算，否则返回「待补」。这是横向比较用的低置信代理，不是店铺报告营收，不可用于保本 CPA。"
+风险与排除规则,异常高价（如 tankfightgear $4.7K 便携榨汁机）、分类与商品不符、无评价无流量的 myshopify 演示站/测试站，单列异常对照，不入主榜；品牌授权不明的第三方转售（nydcrv-yr）、高风险功效宣称（getorvi、caadrl、aqualo）直接判不通过。
+本轮受限项,AdLibrarySpy 公开页在批量读取时触发限流/Cloudflare，部分店铺（solcey/getorvi 等）缺 SimilarWeb 流量；本机 curl 批量抓商品页评论触发 local_rate_limited，商品页 JSON-LD 评论数未取得，统一标「待补」，改用 Amazon/Trustpilot 公开评论做口碑代理。
+与 D1-D3 的交叉印证,"D1 众筹 → D4 官方站：pixelmug（3 SKU）、designrules（9 SKU）承接已验证需求；D2 亚马逊增长 → D4 小站：resilia（3 SKU，牛至类 #1）、metabolae（7 SKU）印证「少 SKU + 高复购/高投放」；D3 长期投流 → D4：resilia 3,420 条在投广告，是少 SKU 也能长期买量的反例与实证。"

@@ -4,7 +4,7 @@
 
 **提交标题规范（2026-12-23 起）**：每次选品一次独立提交，标题固定为 `YYYY-MM-DD HH:MM <选品方向>`，例如 `2026-12-23 14:00 D1 众筹平台近6/12个月TOP10`。
 
-**最新批次**：`selections/2026-12-23-1414/` — D3 Google / Meta 近 5 年持续投流 TOP10（含 ATC/Meta 证据链、持续时长口径、营收预估公式与四门槛入局判断）。此前批次：`selections/2026-12-23-1408/` — D2 亚马逊近 6 个月增长 TOP10；`selections/2026-12-23-1400/` — D1 众筹平台四张 TOP10 榜。
+**最新批次**：`selections/2026-12-23-1449/` — D4 Shopify ≤10 SKU 小站（近 2 年，含域名/网站创建时间/客单价/SKU数量/预估流量与入局判断）。此前批次：`selections/2026-12-23-1414/` — D3 Google / Meta 近 5 年持续投流 TOP10；`selections/2026-12-23-1408/` — D2 亚马逊近 6 个月增长 TOP10；`selections/2026-12-23-1400/` — D1 众筹平台四张 TOP10 榜。
 
 **选品规则技能**：`skills/omnichannel-product-selection/`（v1.0.0，分发包 `skills/omnichannel-product-selection-v1.0.0.zip`），固化 D1 众筹 / D2 亚马逊增长 / D3 Google+Meta 长期投流 / D4 ≤10 SKU 小型独立站四条方向与统一入局分析、Excel 列契约、GitHub 推送规范。
 
