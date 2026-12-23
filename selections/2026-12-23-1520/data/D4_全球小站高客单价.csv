@@ -1,0 +1,27 @@
+﻿序号,域名,国家/地区,客单价,币种,是否≥$200/€200,SKU 数量,预估流量,产品链接,客单价口径,备注
+1,metabolae.com,美国,76.73,USD,否,7,3005000,https://metabolae.com/products/ceylon-cinnamon-7200mg-equivalent-with-mct-oil,非真实AOV；products.json 变体均价估算（USD，中低置信）,3星评论质疑「标签提取物含量与实物不符」；补充剂功效宣称与 FDA 合规待核；月销代理仅作横向比较
+2,spnutrition-us.com,美国,66.56,USD,否,7,1200000,https://spnutrition-us.com,非真实AOV；products.json 变体均价估算（USD，中低置信）,站名含 -us，仍按美国 DTC 归类；权威第三方销量与评论数待补
+3,nydcrv-yr.myshopify.com,美国（售日本品牌）,17.06,USD,否,8,103095,https://nydcrv-yr.myshopify.com,非真实AOV；products.json 变体均价估算（USD，中低置信）,品牌授权链路待核；.myshopify.com 裸域通常代表测试或短期投放站
+4,aqualo.store,阿根廷（西语）,51653.64,ARS,待补（非USD/EUR，未核实汇率）,9,101045,https://aqualo.store,"非真实AOV；原币 ARS，products.json 变体均值 51,653.64 ARS，未核实汇率不折算 USD","上一轮按「异常报价」误判，本轮经 homepage og:price:currency 核实为 ARS，51,653.64 ARS 属正常价带，改列主榜"
+5,origindrops.com,美国,51.1,USD,否,10,26329,https://origindrops.com,非真实AOV；products.json 变体均价估算（USD，中低置信）,草本功效宣称需核 FDA/膳食补充剂标签合规
+6,voltrax.store,巴基斯坦（PKR）,3782.33,PKR,待补（非USD/EUR，未核实汇率）,1,22353,https://voltrax.store/products/voltrax-wifi-mini-ups,"非真实AOV；原币 PKR，products.json 变体均值 3,782.33 PKR，未核实汇率不折算 USD",巴基斯坦负载 shedding 场景，需求迁移到北美/欧洲须验证；带电产品认证与空运成本未取得
+7,caadrl.com,德语区（EUR）,50.2,EUR,否,9,12347,https://caadrl.com,非真实AOV；原币 EUR，products.json 变体均值 50.20 EUR，未核实汇率不折算 USD,上一轮把 50.20 EUR 当作 USD 记为 $50.27，本轮经 homepage og:price:currency 纠正为 EUR；站点归属市场待核
+8,bahtana.com,美国（洪都拉斯原料）,59.5,USD,否,2,待补,https://bahtana.com,非真实AOV；products.json 变体均值 $59.50；案例披露 2026-07~08 实际在线客单 $80~87,案例方注明「客单上升与新offer/付费广告同时发生，不归因于单一改动」；店铺创建 2025-03-10 与现售商品 2026-09-09 相差较大，属商品重建而非新店
+9,skinnica.com,澳大利亚（AUD）,444,AUD,待补（非USD/EUR，未核实汇率）,2,待补,https://skinnica.com,非真实AOV；原币 AUD，products.json 变体均值 444.00 AUD；案例披露在线客单约 $650,案例方持品牌股权，数据自报但附逐周表；澳大利亚市场与北美消费/认证环境不同
+10,shwink.com.au,澳大利亚（AUD）,78.67,AUD,待补（非USD/EUR，未核实汇率）,1,待补,https://shwink.com.au,非真实AOV；原币 AUD，products.json 变体均值 78.67 AUD，未核实汇率不折算 USD,案例方为建站服务商，未披露经营数据；不臆测销量
+11,fybellebeauty.com,新西兰（NZD）,217.21,NZD,待补（非USD/EUR，未核实汇率）,10,待补,https://fybellebeauty.com,非真实AOV；原币 NZD，products.json 变体均值 217.21 NZD，未核实汇率不折算 USD,GemPages/Shopify Blog 单品店案例；官网宣称 FDA approved 与 90-day trial，合规真实性待核
+12,glowchase.shop,美国,116.14,USD,否,2,待补,https://glowchase.shop,非真实AOV；products.json 变体均价估算（USD，中低置信）,不因新站有广告就判为已验证需求
+13,solcey.com,美国,77.71,USD,否,8,待补,https://solcey.com,非真实AOV；products.json 变体均价估算（USD，中低置信）,站内含 Shipping Protection 等 Bogus/附加 SKU，计入产品条目数时需注意口径
+14,designrules.co,美国,174.89,USD,否,9,待补,https://designrules.co,非真实AOV；products.json 变体均价估算（USD，中低置信）,众筹金额来自前轮 D1/近2年稀缺池核验；站点创建日待补
+15,pixelmug.com,澳大利亚（AUD）,139.2,AUD,待补（非USD/EUR，未核实汇率）,3,待补,https://pixelmug.com,非真实AOV；原币 AUD，products.json 变体均值 139.20 AUD，未核实汇率不折算 USD,上一轮把 139.20 AUD 当作 USD 记为 $139.20，本轮经 homepage og:price:currency 纠正为 AUD；站点创建日待补
+16,getorvi.com,美国（待核）,待补,待补,待补,7（ALS）,待补,https://getorvi.com,ALS 第三方快照，本轮 products.json 未取到，标待补,本轮首页/products.json 直连返回 0，数据沿用 ALS 快照并标待核，不臆补
+17,resilia.shop,美国,77.77,USD,否,3,25473795,https://resilia.shop,非真实AOV；products.json 变体均价估算（USD，中低置信）,按「近2年创建或首批商品上架」严格规则列边界对照，不入主榜；结论中重点引用
+18,neckhammock.com,美国,27.41,USD,否,10,待补,https://neckhammock.com,非真实AOV；products.json 变体均价估算（USD）,Shopify Blog / GemPages 单品店名单；按首批商品时间归边界对照
+19,bleame.com,美国,32.33,USD,否,5,待补,https://bleame.com,非真实AOV；products.json 变体均价估算（USD）,Omnisend/SiteBuilderReport 单品店案例，2022 起盘，不在近2年窗口
+20,trimmerboss.com,美国,117.57,USD,否,5,待补,https://trimmerboss.com,非真实AOV；products.json 变体均价估算（USD）,Shopify Blog / Omnisend 单品店案例
+21,aerflo.co,美国（待核）,36.26,USD,否,4,待补,https://aerflo.co,非真实AOV；products.json 变体均价估算（USD）,Shopify Blog 单品店案例
+22,dripsie.com,美国,19.15,USD,否,1,待补,https://dripsie.com,非真实AOV；products.json 变体均价估算（USD）,GemPages 单品店案例
+23,yearsbeer.com,待核,48.29,USD,否,11,待补,https://yearsbeer.com,待补,Shopify Blog 单品店案例，实测已扩至 11 SKU
+24,roccofridge.com,美国,1014.98,USD,是,14,待补,https://roccofridge.com,待补,Shopify Blog 单品店案例，实测已扩至 14 SKU
+25,uk.gear.blizzard.com,英国,待补,待补,待补,0,19510000,https://uk.gear.blizzard.com,待补,Sellercenter Top100 中唯一 products.json ≤10 的域名，经核验为 0 产品空壳，故 Top100 有效 ≤10 SKU 样本 = 0
+26,tankfightgear.myshopify.com,待核,待补,待补,待补,1,待补,https://tankfightgear.myshopify.com,异常报价，不采信,"1 SKU「6-Blade Portable Blender」标价 $4,741.82~$5,581.13，分类为 Small Kitchen Appliances，明显偏离合理价带"
