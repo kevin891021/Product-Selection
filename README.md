@@ -1,6 +1,10 @@
 # Product-Selection
 
-众筹与新品平台选品存档仓库。每次选品结果推送至 `selections/<YYYY-MM-DD>/` 目录。
+全渠道选品存档仓库。每次选品结果推送至 `selections/<YYYY-MM-DD-HHMM>/` 目录（早期 2026-12-23 批次为 `selections/2026-12-23/`）。
+
+**提交标题规范（2026-12-23 起）**：每次选品一次独立提交，标题固定为 `YYYY-MM-DD HH:MM <选品方向>`，例如 `2026-12-23 14:10 D1 众筹平台近6/12个月TOP10`。
+
+**选品规则技能**：`skills/omnichannel-product-selection/`（v1.0.0，分发包 `skills/omnichannel-product-selection-v1.0.0.zip`），固化 D1 众筹 / D2 亚马逊增长 / D3 Google+Meta 长期投流 / D4 ≤10 SKU 小型独立站四条方向与统一入局分析、Excel 列契约、GitHub 推送规范。
 
 ## 目录规范
 
