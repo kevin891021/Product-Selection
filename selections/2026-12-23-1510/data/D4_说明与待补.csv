@@ -1,0 +1,15 @@
+﻿项目,内容
+本轮修正,用户指出上一轮 D4 候选池偏美国，要求统计全球并按 2026-12-22 更新的 Sellercenter 全球 Top100 重新抓取与分析；本轮把全球 Top100 全量核验独立成 Sheet，并把 ≤10 SKU 主榜扩展到美/澳/新/德/阿根廷/巴基斯坦等市场。
+全球 Top100 来源与更新时间,https://sellercenter.io/top-shopify-stores/cn，页面标注「最近更新: 2026-12-22，数据每日更新」。HTML 内嵌 const dataList 共 100 条，覆盖 17 个国家/地区：美国58、英国8、印度7、澳洲5、日本4、加拿大4、巴基斯坦3、法国2，另意大利/菲律宾/德国/捷克/新西兰/墨西哥/巴西/厄瓜多尔/阿联酋各1。
+Top100 关键发现（必须记住）,100 个域名中 63 个 /products.json 可读，37 个因 403/404/超时/地区限制不可读；63 个可读站产品数分布：>250 共33、51~250 共21、11~50 共8、0 共1。最小可读站 82e.com（印度）为 15 SKU；uk.gear.blizzard.com 返回 0 产品（区域空壳）。因此 Sellercenter 全球 Top100 中真正的 ≤10 SKU 小站 = 0，该榜单本质是大站榜，只能作全球覆盖基准与发现入口，不能直接当小 SKU 候选池。
+全球小 SKU 补充发现路径,Omnisend 20 best one-product Shopify stores (2026)、GemPages 18 个单品店示例、Shopify Blog 15 single-product website examples、SiteBuilderReport 21 例、公开建站/投放案例（Bahtana / SKINNICA / Shwink / Resource Electrical），加前轮 AdLibrarySpy + .myshopify.com 索引 + D1–D3 反向找站；共核验 68 个全球候选域名，48 个可读，21 个 ≤10 SKU，其中 15 个首批商品落在近 2 年窗口。
+核心列,域名、国家/地区、网站创建时间、客单价、SKU 数量、预估流量（+ 流量月份与来源/证据）。本次按用户要求补「国家/地区」以体现全球口径。
+时间窗口,2024-12-23 ~ 2026-12-23（近2年创建或首批商品上架）。创建时间双证据并列：第三方档案 Created（DNS+WHOIS 启发式，月精度）与 products.json 最早商品 created_at（日精度），不取单一值冒充精确开户日。
+SKU 口径,Shopify /products.json?limit=250 翻页，取 products 数组长度作为产品条目数（SKU 数）；variants 变体总数单列，不把变体数当 SKU 数（例：trimmerboss.com 5 SKU / 83 变体）。
+客单价口径,真实 AOV 不公开。USD 站用 products.json 变体均价估算并标「非真实AOV」；非 USD 站（ARS/PKR/EUR/AUD/NZD）按 homepage og:price:currency 核实原币，客单价栏写「待补（原币；均值 X 原币）」，不擅自按未核实汇率折算。本轮据此纠正上一轮 caadrl.com（EUR 误记 USD）、pixelmug.com（AUD 误记 USD），并把 aqualo.store（ARS）从异常表改列主榜。
+预估流量口径,优先取 AdLibrarySpy 展示的 SimilarWeb 精确域名月访问，并标月份与环比；未测得一律「待补」，绝不写 0。本轮 AdLibrarySpy 批量读取触发 403/Cloudflare，新增站点流量大多标待补；其中 Bahtana、SKINNICA 改用品牌/代理商公开的第一方 Shopify/Google Ads 报表给出高置信销售体量。
+榜单月销售额口径,Sellercenter 全球 Top100 内嵌字段 month_order_num（页面表头「月销售额 / Monthly Sales」）为第三方估算，与 monthly_visit 一并列原始值供横向参考，不作为店铺真实营收；部分站访问低而销售估值高，口径未在页面说明，引用须谨慎。
+月销代理公式,月销代理下限 USD = 预估流量 × 1.2%（DTC 中位转化率代理）× 客单价估算 × 0.7；上限 = × 1.3。仅用于有实测流量且 USD 计价的站点横向比较，低置信、非真实营收，不输出保本 CPA；任一输入为「待补」即输出「待补」。
+异常站与边界排除规则,异常高价/价格偏离合理价带、分类与商品不符、演示/测试站、无评价无流量的 .myshopify.com 样本、窗口外创建且首批商品亦在窗口外、SKU=11~14 的边界站，全部单列「边界对照与异常站」，不进主榜。
+数据缺口与受限项,① Sellercenter Top100 有 37 个域名 products.json 不可读（403/404/超时/地区限制），按规则不臆补；② AdLibrarySpy 403/Cloudflare，新增站点精确流量与在投广告多数待补；③ 商品页评论批量抓取触发 local_rate_limited，站内评论数待补，口碑代理取 Amazon/Trustpilot；④ 真实 AOV、转化率、CPC、landed cost、退货率与认证成本均未取得。
+可复算文件,data/selections 目录内附 Sellercenter 原始 HTML、sellercenter_top100.csv、global_top100_checked.csv（100 站全量核验）、global_candidates.csv（68 全球候选核验）、data_d4_global.mjs、build_d4_global.mjs、collect_global.py、parse_sellercenter.py 与 domains_global.txt；只读取公开接口，不绕过登录或权限。
