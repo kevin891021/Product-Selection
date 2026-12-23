@@ -2,7 +2,9 @@
 
 全渠道选品存档仓库。每次选品结果推送至 `selections/<YYYY-MM-DD-HHMM>/` 目录（早期 2026-12-23 批次为 `selections/2026-12-23/`）。
 
-**提交标题规范（2026-12-23 起）**：每次选品一次独立提交，标题固定为 `YYYY-MM-DD HH:MM <选品方向>`，例如 `2026-12-23 14:10 D1 众筹平台近6/12个月TOP10`。
+**提交标题规范（2026-12-23 起）**：每次选品一次独立提交，标题固定为 `YYYY-MM-DD HH:MM <选品方向>`，例如 `2026-12-23 14:00 D1 众筹平台近6/12个月TOP10`。
+
+**最新批次**：`selections/2026-12-23-1400/` — D1 众筹平台近 6/12 个月四张 TOP10 榜（16 平台 × 金额/支持人数，含独立站销售与入局判断）。
 
 **选品规则技能**：`skills/omnichannel-product-selection/`（v1.0.0，分发包 `skills/omnichannel-product-selection-v1.0.0.zip`），固化 D1 众筹 / D2 亚马逊增长 / D3 Google+Meta 长期投流 / D4 ≤10 SKU 小型独立站四条方向与统一入局分析、Excel 列契约、GitHub 推送规范。
 
@@ -23,6 +25,11 @@ selections/<YYYY-MM-DD>/
     ├── data_2year.csv / data_1year.csv / data_6month.csv
     ├── data_excluded.csv
     └── data_notes.csv
+
+selections/<YYYY-MM-DD-HHMM>/          # 技能化选品批次（D1~D4）
+├── README.md                          # 本批次结论摘要与待补清单
+├── <方向>_<主题>_<YYYY-MM-DD>.xlsx    # 主表
+└── data/                              # 可复算 CSV 与源数据池
 ```
 
 ## 统计口径
