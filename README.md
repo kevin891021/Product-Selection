@@ -6,7 +6,7 @@
 
 **最新批次**：`selections/2026-12-23-1520/` — D1-D4 高客单价 ≥$200/€200 筛选（新增条件首跑）。此前批次：`selections/2026-12-23-1510/` — D4 全球 Shopify ≤10 SKU 小站（近 2 年，含 Sellercenter 全球 Top100 全量核验 + 16 站全球主榜，覆盖美/澳/新/德/阿根廷/巴基斯坦等）；`selections/2026-12-23-1449/` — D4 Shopify ≤10 SKU 小站首版（偏美国样本，已被 1510 全球版取代）；`selections/2026-12-23-1414/` — D3 Google / Meta 近 5 年持续投流 TOP10；`selections/2026-12-23-1408/` — D2 亚马逊近 6 个月增长 TOP10；`selections/2026-12-23-1400/` — D1 众筹平台四张 TOP10 榜。
 
-**选品规则技能**：`skills/omnichannel-product-selection/`（v1.5.0，分发包 `skills/omnichannel-product-selection-v1.5.0.zip`），固化 D1 众筹 / D2 亚马逊增长 / D3 Google+Meta 长期投流 / D4 **全球**近 2 年 ≤10 SKU 小型独立站（域名、国家/地区、网站创建时间、客单价、SKU 数量、预估流量 + Sellercenter 全球 Top100 全量核验）四条方向与统一入局分析、Excel 列契约、GitHub 推送规范；**2026-12-23 起 D1-D4 通用高客单价条件：登记客单价/产品单价（含币种与档位口径）并输出「是否≥$200/€200」判定列与达标筛选视图**；**2026-12-25 起 D4 关键词定向与流量门槛：先问用户本轮关键词再抓，只收录月访问 >3,000 的站点，无流量数据的站点先不抓（列「流量待补」清单）**；**2026-12-25 起协作技能集成：入局分析加载 `dropshipping-product-research` 判断框架（免费/MIT），实时 Shopify 数据可选 `linkfox-shopify-product-query`（付费算力，先预估经确认）**，并内置标准调用提示词。
+**选品规则技能**：`skills/omnichannel-product-selection/`（v1.6.0，分发包 `skills/omnichannel-product-selection-v1.6.0.zip`），固化 D1 众筹 / D2 亚马逊增长 / D3 Google+Meta 长期投流 / D4 **全球**近 2 年 ≤10 SKU 小型独立站（域名、国家/地区、网站创建时间、客单价、SKU 数量、预估流量 + Sellercenter 全球 Top100 全量核验）四条方向与统一入局分析、Excel 列契约、GitHub 推送规范；**2026-12-23 起 D1-D4 通用高客单价条件：登记客单价/产品单价（含币种与档位口径）并输出「是否≥$200/€200」判定列与达标筛选视图**；**2026-12-25 起 D4 关键词定向与流量三档：>3,000 入表并标「重点查看」、<3,000 不需要、无流量不入 Excel 单列「流量待补」清单（批次 README）**；**2026-12-25 起缺失值一律打 /（不写「待补」不编造）、Excel 取消「说明与待补」Sheet、除独立站外核心字段完整度 <70% 的批次整批不写入 Excel**；协作技能集成 `dropshipping-product-research`（判断框架层）与 `crowdfunding-product-research`（降级路径），并内置标准调用提示词。
 
 ## 目录规范
 
