@@ -36,7 +36,7 @@
 
 **版面规格（v1.10.0，所有 Sheet 强制）**：
 
-1. **列宽统一 50**：每张 Sheet 的每一列列宽固定为 **50 字符宽**；声明式 spec 逐 sheet 写 `columns: {"A:Z": 50}`（超过 26 列时按实际末列扩展，例如 `{"A:AA": 50}`），不得出现更窄的列宽。
+1. **列宽自动、内容多的列保持 50（v1.12.0）**：逐列按内容计算列宽——取表头与该列全部数据单元格的最大显示宽度（中文/全角 2 字符、ASCII 1 字符）。最大显示宽度 ≥ 30 字符或属于长文本字段（产品、产品链接、备注、入局方向、成长可能性、市场体量调研、各类口径说明）→ 固定 **50 字符宽**（spec 写 `columns: {"<列字母>": 50}`）；其余列 → `min(50, max(10, 最大显示宽度 + 3))` 字符宽（逐列写入 `columns` 映射，如 `{"A": 8, "B": 42, "C": 16}`），短列自动收窄，不留大片空白。
 2. **行高自动、不挤压**：**不设 `rowHeights`**（不写固定行高、不压缩行高），单元格样式设 `wrap: true`、`valign: "top"`，长文本自动换行并由内容撑开行高；不得省略换行设置导致内容被截断或挤压。
 3. **不设名为「口径」的列**：所有 Sheet 删除列头恰好为「口径」的列（含「高客单价≥$200/€200」达标筛选 Sheet 的「口径」列）；档位/价格口径说明并入「备注」或批次 README。带具体专名的说明列（「客单价口径」「榜单代理口径」「热度代理口径」「预估口径」）按方向细则保留。
 
@@ -62,7 +62,7 @@ node "C:/Users/Administrator/.workbuddy/plugins/cache/workbuddy-builtin/workbudd
 ```
 
 - 样式对象写在每个 sheet 内（引擎契约）；公式必须用动态行号，避免循环引用。
-- 版面按「版面规格」逐 sheet 落地：`columns: {"A:<末列>": 50}`、不写 `rowHeights`、样式 `wrap: true` + `valign: "top"`；生成后抽查 `<cols>` 与 `<row>` 确认列宽 50、无固定行高。
+- 版面按「版面规格」逐 sheet 落地：按列内容计算 `columns` 逐列映射（内容多的列 50、其余自适应）、不写 `rowHeights`、样式 `wrap: true` + `valign: "top"`；生成后抽查 `<cols>` 与 `<row>` 确认长列 50、短列收窄、无固定行高。
 - 构建后必须确认所有公式校验通过；若落盘时因文件占用生成 `.xlsx.building-<pid>.xlsx`，手动重命名为目标文件名并校验 zip 魔数 `PK` 与文件大小。
 - 原始可复算 CSV/JSON 一并交付到批次 `data/` 目录。
 
@@ -86,5 +86,5 @@ node "C:/Users/Administrator/.workbuddy/plugins/cache/workbuddy-builtin/workbudd
 
 - **目标工作簿**：`https://uagiu2d697.feishu.cn/sheets/O5pHsF52FhRs2gtFkUkcZwNonCh`（token `O5pHsF52FhRs2gtFkUkcZwNonCh`）。
 - **每次必填两张表**：① 本次方向的「销售 TOP10」主榜；② 本次方向的「客单价 >200」高客单价达标筛选表。不管 D1–D6 哪个平台、后续新增哪个方向，均须同步，不跳过。
-- **写入方式**：用 `lark-cli sheets`（`--as user`，`--domain sheets` 授权）先 `+workbook-info` 查子表，按 `<方向>-销售TOP10` / `<方向>-客单价>200` 新建子表（如 `D6-销售TOP10`、`D6-客单价>200`），**保留原有子表如 `Sheet1`、不覆盖已有数据**；用 `+table-put --sheets @payload.json --styles @styles.json` 一次写两表，仅全数值列设 `float64`、含 `/` 列设 `object`，样式为表头蓝底白字加粗、全表自动换行+顶端对齐、列宽 355px（≈50 字符宽）、行高 `auto`、冻结首行，无「汇总」与「口径」列；写后 `+csv-get` / `+sheet-info --include col_widths,row_heights,frozen` 回读首、中、末行与列宽行高。
+- **写入方式**：用 `lark-cli sheets`（`--as user`，`--domain sheets` 授权）先 `+workbook-info` 查子表，按 `<方向>-销售TOP10` / `<方向>-客单价>200` 新建子表（如 `D6-销售TOP10`、`D6-客单价>200`），**保留原有子表如 `Sheet1`、不覆盖已有数据**；用 `+table-put --sheets @payload.json --styles @styles.json` 一次写两表，仅全数值列设 `float64`、含 `/` 列设 `object`，样式为表头蓝底白字加粗、全表自动换行+顶端对齐、行高 `auto`、冻结首行，无「汇总」与「口径」列；列宽按「版面规格」逐列计算像素宽（内容多的列 355px≈50 字符宽，其余 `Math.round(字符宽 × 7 + 5)`），在 `styles.col_sizes` 逐列写入（飞书无 `auto` 列宽枚举，以逐列像素等效自动列宽；已推送的表可单独用 `+cols-resize --widths @widths.json` 更新列宽、不重写数据）；写后 `+csv-get` / `+sheet-info --include col_widths,row_heights,frozen` 回读首、中、末行与列宽行高。
 - **授权过期处理**：跑 `lark-cli auth login --domain sheets --no-wait --json`，用 `lark-cli auth qrcode` 生成二维码，把 `verification_url` 与二维码交给用户授权，用户确认后执行 `lark-cli auth login --device-code <device_code>` 再继续写入；不得静默跳过同步。
