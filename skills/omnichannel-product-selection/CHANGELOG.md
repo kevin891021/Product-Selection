@@ -1,5 +1,15 @@
 # 版本记录 — omnichannel-product-selection
 
+## 1.9.0（2026-12-29）
+
+**新增 D6 方向：欧洲平台销售榜（Cdiscount 类）**（用户需求，2026-12-29 实测后固化）：
+
+- **平台范围**：Cdiscount（法国）为主；Fnac / Darty / Boulanger / La Redoute / Allegro 等欧洲同类补入。
+- **抓取对象**：「Meilleures ventes」类目销售榜 TOP10（按用户关键词/类目定向），核心列「日期、产品、类目、客单价/产品单价（EUR 为主）、销量/销售额代理、产品链接」。
+- **抓取红线（实测）**：Cdiscount 全站 Cloudflare 保护（curl/WebFetch 403/人机验证）→ 只用真实浏览器（browser-automation-cdp）低频逐页抓公开榜单页；**遵守 robots `Disallow: *.html?page=*`，只取每类目第一页严禁翻页**；不绕登录不破验证；规模化引导官方 Marketplace API。
+- **榜单代理三档**：榜单位次 ≤10 或评论数 ≥50 → 入表标「重点查看」；不过门槛不需要；无代理数据不入 Excel 单列「榜单待补」清单。销量不公开，榜单位次+评论数只作代理口径不冒充销量。
+- EUR 直接判 ≥€200；70% 完整度门槛适用（属其它渠道）；新增 `references/direction-6-cdiscount.md` 与 `D6-欧洲平台销售榜TOP10` Sheet 契约；标准调用提示词同步六方向。
+
 ## 1.8.0（2026-12-25）
 
 **新增 D5 方向：Etsy 类平台（产品/榜单，按独立站规则）**（用户需求）：
