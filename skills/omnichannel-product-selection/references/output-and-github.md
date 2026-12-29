@@ -81,3 +81,10 @@ node "C:/Users/Administrator/.workbuddy/plugins/cache/workbuddy-builtin/workbudd
 ## 四、交付展示
 
 生成完成后调用 `present_files` 展示主 Excel 与批次 README；正文给出各方向实际抓取条数、代表项目、独立站供给判断、入局方向与数据缺口，不夸大结论。
+
+## 五、飞书表格同步契约（v1.11.0，所有平台通用强制）
+
+- **目标工作簿**：`https://uagiu2d697.feishu.cn/sheets/O5pHsF52FhRs2gtFkUkcZwNonCh`（token `O5pHsF52FhRs2gtFkUkcZwNonCh`）。
+- **每次必填两张表**：① 本次方向的「销售 TOP10」主榜；② 本次方向的「客单价 >200」高客单价达标筛选表。不管 D1–D6 哪个平台、后续新增哪个方向，均须同步，不跳过。
+- **写入方式**：用 `lark-cli sheets`（`--as user`，`--domain sheets` 授权）先 `+workbook-info` 查子表，按 `<方向>-销售TOP10` / `<方向>-客单价>200` 或工作簿已有约定子表名写入，**不覆盖已有数据**；列宽 50 字符宽（≈355px）、行高自动不设固定高度、文本自动换行，无「汇总」与「口径」列；写后 `+csv-get` / `+sheet-info` 回读首、中、末行与列宽行高。
+- **授权过期处理**：跑 `lark-cli auth login --domain sheets --no-wait --json`，用 `lark-cli auth qrcode` 生成二维码，把 `verification_url` 与二维码交给用户授权，用户确认后执行 `lark-cli auth login --device-code <device_code>` 再继续写入；不得静默跳过同步。
