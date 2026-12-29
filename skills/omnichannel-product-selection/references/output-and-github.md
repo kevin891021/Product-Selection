@@ -86,5 +86,5 @@ node "C:/Users/Administrator/.workbuddy/plugins/cache/workbuddy-builtin/workbudd
 
 - **目标工作簿**：`https://uagiu2d697.feishu.cn/sheets/O5pHsF52FhRs2gtFkUkcZwNonCh`（token `O5pHsF52FhRs2gtFkUkcZwNonCh`）。
 - **每次必填两张表**：① 本次方向的「销售 TOP10」主榜；② 本次方向的「客单价 >200」高客单价达标筛选表。不管 D1–D6 哪个平台、后续新增哪个方向，均须同步，不跳过。
-- **写入方式**：用 `lark-cli sheets`（`--as user`，`--domain sheets` 授权）先 `+workbook-info` 查子表，按 `<方向>-销售TOP10` / `<方向>-客单价>200` 或工作簿已有约定子表名写入，**不覆盖已有数据**；列宽 50 字符宽（≈355px）、行高自动不设固定高度、文本自动换行，无「汇总」与「口径」列；写后 `+csv-get` / `+sheet-info` 回读首、中、末行与列宽行高。
+- **写入方式**：用 `lark-cli sheets`（`--as user`，`--domain sheets` 授权）先 `+workbook-info` 查子表，按 `<方向>-销售TOP10` / `<方向>-客单价>200` 新建子表（如 `D6-销售TOP10`、`D6-客单价>200`），**保留原有子表如 `Sheet1`、不覆盖已有数据**；用 `+table-put --sheets @payload.json --styles @styles.json` 一次写两表，仅全数值列设 `float64`、含 `/` 列设 `object`，样式为表头蓝底白字加粗、全表自动换行+顶端对齐、列宽 355px（≈50 字符宽）、行高 `auto`、冻结首行，无「汇总」与「口径」列；写后 `+csv-get` / `+sheet-info --include col_widths,row_heights,frozen` 回读首、中、末行与列宽行高。
 - **授权过期处理**：跑 `lark-cli auth login --domain sheets --no-wait --json`，用 `lark-cli auth qrcode` 生成二维码，把 `verification_url` 与二维码交给用户授权，用户确认后执行 `lark-cli auth login --device-code <device_code>` 再继续写入；不得静默跳过同步。

@@ -1,6 +1,6 @@
 ---
 name: omnichannel-product-selection
-version: 1.11.0
+version: 1.11.1
 display_name: 全渠道选品与独立站入局评估
 display_name_en: Omnichannel Product Selection & DTC Entry Assessment
 description: 按六条固定方向（众筹平台、亚马逊热销增长、Google/Meta 长期投流、10 SKU 以内小型独立站、Etsy 类手工/设计平台、Cdiscount 类欧洲平台销售榜单）定期抓取真实数据，分析产品在 Shopify/WordPress 等独立站的销售情况、体量、是否可入局与入局方向，输出 Excel 并按「日期+时间+选品方向」标题推送到 kevin891021/Product-Selection。用于跨境独立站选品、机会交叉验证与进入路径判断；不用于直接跟款、编造销量或给出无成本依据的盈利承诺。
@@ -74,7 +74,7 @@ agent_created: true
     - **目标飞书表格**：`https://uagiu2d697.feishu.cn/sheets/O5pHsF52FhRs2gtFkUkcZwNonCh`（工作簿 token `O5pHsF52FhRs2gtFkUkcZwNonCh`）。
     - **必填两张表**：① **销售 TOP10 表**（各方向主榜，如 `D1-众筹6月金额TOP10` / `D2-亚马逊增长TOP10` / `D3-长期广告TOP10` / `D4-全球≤10SKU主榜` / `D5-Etsy类平台TOP10` / `D6-欧洲平台销售榜TOP10`）；② **客单价 >200 表**（高客单价达标筛选 Sheet，如 `高客单价≥$200/€200`）。
     - **跨平台一致**：不管从哪个平台（D1–D6 及未来新增方向）选品，都按本条执行，不因平台不同而跳过。
-    - **写入规则**：先读取工作簿现有子表结构，按「方向-销售TOP10」「方向-客单价>200」或工作簿已有约定子表名写入，**不覆盖已有数据**；两张表均遵守 v1.10.0 版面规则（无「汇总」、无「口径」列、列宽 50 字符宽≈355px、行高自动不设固定行高、文本自动换行），写后回读首/中/末行核对。飞书授权过期时按 `lark-cli auth login --domain sheets --no-wait --json` 生成验证链接与二维码交用户授权，授权后再完成写入，不擅自跳过同步。
+    - **写入规则**：先 `+workbook-info` 读取现有子表；按 `<方向>-销售TOP10` 与 `<方向>-客单价>200` 命名新建子表（如本次 `D6-销售TOP10`、`D6-客单价>200`；同方向多批次可加日期后缀），**保留原有子表（如 `Sheet1`）与已有数据不覆盖**。用 `lark-cli sheets +table-put --as user --sheets @payload.json --styles @styles.json` 一次写两张表：仅全列均为数值的列设 `float64`/数值格式，含 `/` 的 mixed 列设 `object` 保真；样式为表头加粗蓝底白字居中、全表自动换行+顶端对齐、列宽 355px（≈50 字符宽）、行高 `auto`、冻结首行。写后 `+csv-get` 回读首/中/末行、`+sheet-info --include col_widths,row_heights,frozen` 核对版式。飞书授权过期时按 `lark-cli auth login --domain sheets --no-wait --json` 生成验证链接与二维码交用户授权，授权后再完成写入，不擅自跳过同步。
 
 ## 执行流程
 
