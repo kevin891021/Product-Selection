@@ -1,5 +1,13 @@
 # 版本记录 — omnichannel-product-selection
 
+## 2.3.1（2027-01-02）
+
+**新增规则仓库 `kevin891021/Products` 与同步契约**（用户指定「把规则写在里面」）：
+
+1. 规则本体放 `kevin891021/Products`：`rules/SKILL.md`、`rules/references/*`、`rules/scripts/embed_thumbs.py`、`rules/CHANGELOG.md`，根 `README.md` 为规则中文总览（定位/标的池/数据源/价格分层/销量/竞争判定/26 列清单/去列纪律/产品图嵌图/版式/飞书/GitHub 两仓库分工）。
+2. 选品结果仍推 `kevin891021/Product-Selection`；两仓库分工写入 `SKILL.md` 第 6 步与 `references/output-and-github.md` 第三节，规则变更必须同步推送 `Products`（提交标题 `rules: vX.Y.Z <摘要>`）。
+3. `Product-Selection` 的根 README 同步声明规则仓库位置。
+
 ## 2.3.0（2027-01-02）
 
 **按用户要求去掉四列：`对手流量`、`溢价空间（USD）`、`置信度`、`备注`**（主表 30→26 列；`入局评估` 9→7 列）：

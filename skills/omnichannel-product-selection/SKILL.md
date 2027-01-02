@@ -1,6 +1,6 @@
 ---
 name: omnichannel-product-selection
-version: 2.3.0
+version: 2.3.1
 display_name: 北美独立站溢价选品（亚马逊 / Etsy / 众筹）
 display_name_en: North America DTC Premium Product Selection
 description: 以美国为主的北美市场为标的池，从亚马逊榜单、Etsy 榜单、众筹平台榜单三个数据源（每次只抓一个平台的一个品类）按价格分层（40–100 / 100–200 / 200+ USD）抓取已被市场验证（销量 > 300）的产品，用 Google 核心关键词/品牌词搜索结果判定独立站赛道竞争（独立站赛道竞争偏弱为优），输出 Excel、推送 GitHub 并同步到用户指定的飞书表格。用于避开亚马逊红海，在独立站（Google 搜索、社媒投放）拿到溢价空间。
@@ -138,7 +138,8 @@ agent_created: true
 
 ### 第 6 步：推送 GitHub
 
-仓库 `kevin891021/Product-Selection`，方向写 `<平台>-<品类>`，提交标题固定 **`YYYY-MM-DD HH:MM <选品方向>`**（例：`2027-01-02 12:30 亚马逊-宠物用品`），目录 `selections/<YYYY-MM-DD-HHMM>/`，同步根 README 索引。
+- **规则仓库 `kevin891021/Products`（v2.3.1 起，2027-01-02 用户指定）**：本项目规则统一放在该仓库 `rules/`（`SKILL.md`、`references/`、`scripts/embed_thumbs.py`、`CHANGELOG.md`），根 `README.md` 为规则中文总览；**每次规则改动必须同步推送到此仓库**（提交标题 `rules: vX.Y.Z <摘要>`）。
+- **选品结果仓库 `kevin891021/Product-Selection`**：方向写 `<平台>-<品类>`，提交标题固定 **`YYYY-MM-DD HH:MM <选品方向>`**（例：`2027-01-02 12:30 亚马逊-宠物用品`），目录 `selections/<YYYY-MM-DD-HHMM>/`，同步根 README 索引。
 
 ### 第 7 步：同步飞书表格
 

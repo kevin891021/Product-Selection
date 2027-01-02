@@ -90,7 +90,8 @@ node "C:/Users/Administrator/.workbuddy/plugins/cache/workbuddy-builtin/workbudd
 
 ## 三、GitHub 推送契约（强制）
 
-- 仓库：`https://github.com/kevin891021/Product-Selection`（默认分支 `main`，本地工作副本放 D 盘工作区）。
+- **规则仓库**：`https://github.com/kevin891021/Products`（默认分支 `main`）——放规则本体：`rules/SKILL.md`、`rules/references/`、`rules/scripts/embed_thumbs.py`、`rules/CHANGELOG.md`，根 `README.md` 为规则中文总览。**每次规则版本变更必须同步推送**，提交标题 `rules: vX.Y.Z <摘要>`（例：`rules: v2.3.1 规则仓库地址与同步契约`）。
+- **选品结果仓库**：`https://github.com/kevin891021/Product-Selection`（默认分支 `main`，本地工作副本放 D 盘工作区）。
 - **每次选品一次独立提交，提交标题固定：`YYYY-MM-DD HH:MM <选品方向>`**，其中选品方向写 `<平台>-<品类>`（例：`2027-01-02 12:30 亚马逊-宠物用品`）。
 - 目录：`selections/<YYYY-MM-DD-HHMM>/` 下放 `北美选品_<平台>-<品类>_<YYYY-MM-DD-HHMM>.xlsx`、`README.md`、`data/`（源 CSV/JSON）。
 - 同步更新根 `README.md` 批次索引表（批次、平台/品类、文件、核心结论、数据缺口）。
