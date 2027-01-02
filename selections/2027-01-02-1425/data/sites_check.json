@@ -1,0 +1,101 @@
+{
+ "topcatproducts.com": {
+  "note": "32\" 编织剑麻 + 可替换柱（田纳西手工）",
+  "registration": "2002-01-16",
+  "html_len": 197390,
+  "title": "Vinyl Base Cat Scratching Post | TopCat Products",
+  "signals": {
+   "shopify": false,
+   "cart": true,
+   "reviews": true,
+   "newsletter": true,
+   "coupon": false,
+   "returns": true,
+   "currency": false
+  },
+  "prices_seen": []
+ },
+ "konelcare.com": {
+  "note": "35\" 梨木剑麻 + 1 年免费换绳",
+  "registration": "2021-09-28",
+  "html_len": 24083,
+  "title": "Premium 35&quot; Cat Scratching Post – Natural Pear Wood, Sisal Rope, Rubber Wood Base with Oak Skin, Ideal for Large Ca",
+  "signals": {
+   "shopify": false,
+   "cart": false,
+   "reviews": true,
+   "newsletter": false,
+   "coupon": false,
+   "returns": true,
+   "currency": false
+  },
+  "prices_seen": [
+   "89.00",
+   "30",
+   "259.00",
+   "259.00",
+   "38.00",
+   "129.00"
+  ]
+ },
+ "smartcatpet.com": {
+  "note": "SmartCat 品牌官网（32\" 剑麻柱）",
+  "registration": "",
+  "html_len": 0,
+  "title": "",
+  "signals": {},
+  "prices_seen": []
+ },
+ "catastrophiccreations.com": {
+  "note": "壁挂/设计款（上一批核验）",
+  "registration": "2013-12-13",
+  "html_len": 0,
+  "title": "",
+  "signals": {},
+  "prices_seen": []
+ },
+ "prydepets.com": {
+  "note": "壁挂攀爬架（上一批核验）",
+  "registration": "2023-02-22",
+  "html_len": 673801,
+  "title": "Pryde Pets | Enrichment for cats, dogs and beautiful homes",
+  "signals": {
+   "shopify": true,
+   "cart": true,
+   "reviews": true,
+   "newsletter": true,
+   "coupon": true,
+   "returns": false,
+   "currency": true
+  },
+  "prices_seen": [
+   "49.00",
+   "59.00",
+   "175",
+   "50"
+  ]
+ },
+ "maupets.com": {
+  "note": "现代猫家具（上一批核验）",
+  "registration": "2019-08-16",
+  "html_len": 787166,
+  "title": "Modern Cat Furniture, Luxury Cat Tree, Luxury Cat Beds",
+  "signals": {
+   "shopify": true,
+   "cart": true,
+   "reviews": true,
+   "newsletter": true,
+   "coupon": false,
+   "returns": true,
+   "currency": true
+  },
+  "prices_seen": [
+   "299",
+   "329",
+   "399",
+   "749",
+   "899",
+   "899"
+  ]
+ }
+}
