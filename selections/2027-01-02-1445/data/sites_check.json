@@ -1,0 +1,212 @@
+{
+ "solostove.com": {
+  "registration": "2011-07-11",
+  "html_len": 0,
+  "signals": {},
+  "title": ""
+ },
+ "breeo.com": {
+  "registration": "2005-04-19",
+  "html_len": 1068249,
+  "signals": {
+   "shopify": true,
+   "cart": true,
+   "reviews": true,
+   "newsletter": true,
+   "bundle": true,
+   "coupon": true,
+   "returns": true,
+   "currency": true
+  },
+  "title": "The Original Smokeless Fire Pit"
+ },
+ "firepitcollective.com": {
+  "registration": "2020-08-24",
+  "html_len": 0,
+  "signals": {},
+  "title": ""
+ },
+ "aj-enjoy.com": {
+  "registration": "2021-12-28",
+  "html_len": 572644,
+  "signals": {
+   "shopify": true,
+   "cart": true,
+   "reviews": true,
+   "newsletter": true,
+   "bundle": true,
+   "coupon": false,
+   "returns": true,
+   "currency": true
+  },
+  "title": "Outdoor Living Expert With Fire Pit\n &ndash; AJ-Enjoy"
+ },
+ "smartfirepits.com": {
+  "registration": "2026-01-14",
+  "html_len": 0,
+  "signals": {},
+  "title": ""
+ },
+ "wesellfirepits.com": {
+  "registration": "2021-11-22",
+  "html_len": 520844,
+  "signals": {
+   "shopify": true,
+   "cart": true,
+   "reviews": true,
+   "newsletter": true,
+   "bundle": true,
+   "coupon": true,
+   "returns": true,
+   "currency": true
+  },
+  "title": "Top-Quality Fire Pits for Ultimate Outdoor Ambiance | We Sell Fire Pit"
+ },
+ "theoutdoorplus.com": {
+  "registration": "",
+  "html_len": 0,
+  "signals": {},
+  "title": ""
+ },
+ "woodlanddirect.com": {
+  "registration": "2004-05-17",
+  "html_len": 0,
+  "signals": {},
+  "title": ""
+ },
+ "usfireplacestore.com": {
+  "registration": "2019-03-31",
+  "html_len": 708409,
+  "signals": {
+   "shopify": true,
+   "cart": true,
+   "reviews": true,
+   "newsletter": true,
+   "bundle": true,
+   "coupon": false,
+   "returns": true,
+   "currency": true
+  },
+  "title": "US Fireplace Store - America&#39;s Largest Selection of Hearth Products"
+ },
+ "tikibrand.com": {
+  "registration": "2009-12-17",
+  "html_len": 887194,
+  "signals": {
+   "shopify": true,
+   "cart": true,
+   "reviews": true,
+   "newsletter": true,
+   "bundle": true,
+   "coupon": true,
+   "returns": true,
+   "currency": true
+  },
+  "title": "Smokeless Fire Pits, Outdoor Torches &amp; Mosquito Repellent\n\n            &ndash;\n            TIKI Brand"
+ },
+ "thebluerooster.com": {
+  "registration": "",
+  "html_len": 217655,
+  "signals": {
+   "shopify": false,
+   "cart": true,
+   "reviews": true,
+   "newsletter": true,
+   "bundle": true,
+   "coupon": false,
+   "returns": true,
+   "currency": true
+  },
+  "title": "The Blue Rooster Cast Aluminum Chimineas - The Blue Rooster Company"
+ },
+ "sunnydazedecor.com": {
+  "registration": "",
+  "html_len": 262625,
+  "signals": {
+   "shopify": true,
+   "cart": true,
+   "reviews": true,
+   "newsletter": true,
+   "bundle": true,
+   "coupon": false,
+   "returns": true,
+   "currency": true
+  },
+  "title": "Sunnydaze Decor | Official Brand Website | Free Shipping"
+ },
+ "mrheater.com": {
+  "registration": "1996-09-04",
+  "html_len": 377871,
+  "signals": {
+   "shopify": true,
+   "cart": true,
+   "reviews": false,
+   "newsletter": true,
+   "bundle": true,
+   "coupon": false,
+   "returns": true,
+   "currency": true
+  },
+  "title": "Mr. Heater®: Keep Warm. Stay Comfortable."
+ },
+ "campchef.com": {
+  "registration": "1996-03-13",
+  "html_len": 377575,
+  "signals": {
+   "shopify": true,
+   "cart": true,
+   "reviews": true,
+   "newsletter": true,
+   "bundle": true,
+   "coupon": false,
+   "returns": true,
+   "currency": true
+  },
+  "title": "Outdoor Grills, Smokers, Pizza Ovens &amp; Cookware\n&ndash; Camp Chef"
+ },
+ "heatstripusa.com": {
+  "registration": "2013-09-09",
+  "html_len": 0,
+  "signals": {},
+  "title": ""
+ },
+ "infratech.com": {
+  "registration": "1995-03-09",
+  "html_len": 0,
+  "signals": {},
+  "title": ""
+ },
+ "allenandrothco.com": {
+  "registration": "2025-11-04",
+  "html_len": 345927,
+  "signals": {
+   "shopify": false,
+   "cart": false,
+   "reviews": false,
+   "newsletter": false,
+   "bundle": false,
+   "coupon": false,
+   "returns": true,
+   "currency": false
+  },
+  "title": "Allen + Roth Official Website"
+ },
+ "prismshapes.com": {
+  "registration": "",
+  "html_len": 0,
+  "signals": {},
+  "title": ""
+ },
+ "elementifirepits.com": {
+  "registration": "2017-10-30",
+  "html_len": 0,
+  "signals": {},
+  "title": ""
+ },
+ "realflame.com": {
+  "registration": "1998-04-29",
+  "html_len": 0,
+  "signals": {},
+  "title": ""
+ }
+}
