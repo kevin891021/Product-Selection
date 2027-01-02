@@ -1,0 +1,167 @@
+{
+ "leatherings.com": {
+  "registration": "",
+  "html_len": 0,
+  "signals": {},
+  "title": ""
+ },
+ "j4jacket.com": {
+  "registration": "2015-12-29",
+  "html_len": 171272,
+  "signals": {
+   "shopify": false,
+   "cart": true,
+   "reviews": true,
+   "newsletter": false,
+   "bundle": false,
+   "coupon": false,
+   "returns": true,
+   "currency": true
+  },
+  "title": "Leather Jackets for Men and Women – J4 Jacket"
+ },
+ "jacketempire.com": {
+  "registration": "2019-10-07",
+  "html_len": 640024,
+  "signals": {
+   "shopify": false,
+   "cart": true,
+   "reviews": true,
+   "newsletter": true,
+   "bundle": false,
+   "coupon": false,
+   "returns": true,
+   "currency": true
+  },
+  "title": "Buy Genuine Leather Jackets | Men’s &amp; Women’s | Jacket Empire"
+ },
+ "theleathercity.com": {
+  "registration": "2017-01-09",
+  "html_len": 0,
+  "signals": {},
+  "title": ""
+ },
+ "wolfandcoat.com": {
+  "registration": "2017-04-23",
+  "html_len": 366639,
+  "signals": {
+   "shopify": true,
+   "cart": true,
+   "reviews": true,
+   "newsletter": true,
+   "bundle": true,
+   "coupon": false,
+   "returns": false,
+   "currency": true
+  },
+  "title": "Wolf & Coat | Men's Jackets and Coats"
+ },
+ "triplefatgoose.com": {
+  "registration": "2006-02-09",
+  "html_len": 0,
+  "signals": {},
+  "title": ""
+ },
+ "flannelgo.com": {
+  "registration": "",
+  "html_len": 991245,
+  "signals": {
+   "shopify": true,
+   "cart": true,
+   "reviews": true,
+   "newsletter": true,
+   "bundle": true,
+   "coupon": false,
+   "returns": false,
+   "currency": true
+  },
+  "title": "FlannelGo | Made for Moments That Matter."
+ },
+ "weatherproofgarment.com": {
+  "registration": "",
+  "html_len": 385124,
+  "signals": {
+   "shopify": true,
+   "cart": true,
+   "reviews": true,
+   "newsletter": true,
+   "bundle": true,
+   "coupon": false,
+   "returns": true,
+   "currency": true
+  },
+  "title": "Weatherproof® Garment Company | Jackets, Coats &amp; Rain Gear Since 1948"
+ },
+ "originusa.com": {
+  "registration": "2005-04-23",
+  "html_len": 1199750,
+  "signals": {
+   "shopify": true,
+   "cart": true,
+   "reviews": true,
+   "newsletter": true,
+   "bundle": true,
+   "coupon": false,
+   "returns": false,
+   "currency": true
+  },
+  "title": "ORIGIN® American-Made Apparel, Boots, and BJJ Gear"
+ },
+ "ghostgolf.uk": {
+  "registration": "2021-04-07",
+  "html_len": 884952,
+  "signals": {
+   "shopify": true,
+   "cart": true,
+   "reviews": true,
+   "newsletter": true,
+   "bundle": true,
+   "coupon": false,
+   "returns": true,
+   "currency": true
+  },
+  "title": "Ghost Golf | Golf Bags, Magnetic Towels and Apparel"
+ },
+ "coreyandconewyork.com": {
+  "registration": "2026-10-13",
+  "html_len": 461156,
+  "signals": {
+   "shopify": true,
+   "cart": true,
+   "reviews": true,
+   "newsletter": true,
+   "bundle": true,
+   "coupon": true,
+   "returns": true,
+   "currency": true
+  },
+  "title": "Corey and Co | Fashion for Women & Men"
+ },
+ "carhartt.com": {
+  "registration": "1996-02-22",
+  "html_len": 0,
+  "signals": {},
+  "title": ""
+ },
+ "filson.com": {
+  "registration": "1996-02-11",
+  "html_len": 642859,
+  "signals": {
+   "shopify": true,
+   "cart": true,
+   "reviews": true,
+   "newsletter": true,
+   "bundle": true,
+   "coupon": false,
+   "returns": false,
+   "currency": true
+  },
+  "title": "Filson - Better Outdoor Clothes, Bags, and Accessories"
+ },
+ "thenorthface.com": {
+  "registration": "1995-10-27",
+  "html_len": 0,
+  "signals": {},
+  "title": ""
+ }
+}
