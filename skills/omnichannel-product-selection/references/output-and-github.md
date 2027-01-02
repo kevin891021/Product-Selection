@@ -1,4 +1,4 @@
-# Excel 输出契约与 GitHub / 飞书同步规范（v2.1.0）
+# Excel 输出契约与 GitHub / 飞书同步规范（v2.2.0）
 
 ## 一、Excel 文件与 Sheet 结构
 
@@ -21,7 +21,7 @@
 | 榜单 | **主列** | 榜单名：`Best Sellers` / `New Releases` / `Movers & Shakers` / `Most Wished For` / `Gift Ideas`；Etsy、众筹填对应榜名 |
 | 类目 | **主列** | 用户指定品类 + 类目节点路径（如 `宠物用品 > 狗用品`） |
 | 排名 | 主列 | 榜单名次（如 `#12`） |
-| 产品图 | **主列** | 产品主图 URL（原图/600px 版本，正方形预览可用）；取不到打 `/` |
+| 产品图 | **主列** | **内嵌正方形缩略图**（v2.2.0 起）：单元格内锚定 92px 方图、行高 78pt、列宽 15；取不到打 `/`（见下「产品缩略图」节） |
 | 产品 | 主列 | 产品名（原文，不截断） |
 | 产品关键词 | **主列** | 英文核心关键词（1 个主词，可加 1 个近义备选） |
 | 产品身份标识 | **主列** | 亚马逊 = ASIN；Etsy = listing ID；众筹 = 项目 slug/ID |
@@ -70,7 +70,7 @@
 
 **版面规格**：
 1. **列宽自动、内容多的列保持 50**：逐列按内容计算——中文/全角 2 字符、ASCII 1 字符；最大显示宽度 ≥ 30 字符或长文本列（产品、产品链接、备注、入局方向、成长可能性、竞品证据等）→ 固定 **50 字符宽**（spec `columns: {"<列字母>": 50}`；飞书 355px）；其余列 `min(50, max(10, 最大显示宽度 + 3))` 字符宽（飞书像素 `Math.round(字符宽 × 7 + 5)`）。
-2. **行高自动、不挤压**：**不设 `rowHeights`**；单元格样式 `wrap: true`、`valign: "top"`，由内容撑开行高。
+2. **行高自动、不挤压**：**不设 `rowHeights`**；单元格样式 `wrap: true`、`valign: "top"`，由内容撑开行高。**例外**：内嵌产品图的数据行行高固定 78pt（装 92px 方图），`产品图` 列列宽 15 字符（≈110px）。
 3. 样式对象写在每个 sheet 内（引擎契约）；公式用动态行号，避免循环引用；公式须通过构建引擎校验；关键成本输入留空。
 
 ## 二、构建方式
@@ -82,6 +82,14 @@ node "C:/Users/Administrator/.workbuddy/plugins/cache/workbuddy-builtin/workbudd
 - 构建后确认所有公式通过；落盘遇 `.xlsx.building-<pid>.xlsx`（EBUSY）时手动重命名为目标文件名并校验 zip 魔数 `PK` 与文件大小。
 - 生成后抽查 `<cols>` 与 `<row>`：长列 50、短列收窄、无固定行高。
 - 原始可复算 CSV/JSON 一并交付到批次 `data/` 目录。
+
+### 产品缩略图（v2.2.0，内嵌可预览）
+
+1. **下载原图**：按入表行 `产品图` URL 下载商品主图（`m.media-amazon.com`，`requests` + UA，8 张约 1–2 秒；失败重试 1 次，仍失败则打 `/`）。
+2. **裁方缩略**：Pillow 居中裁 1:1 → `resize(180,180)` → JPEG quality 86，存 `<批次>/thumbs/<产品身份标识>.jpg`（亚马逊=ASIN）。
+3. **写入表格**：`python scripts/embed_thumbs.py <xlsx> <thumbs_dir>`——按表头定位 `产品图` / `产品身份标识` 列，清空 URL 文本，用 openpyxl `OneCellAnchor` 把 92px 方图锚定在单元格内（水平居中偏移 `(col_px−92)/2`），设该列宽 15、该行高 78pt；已存在的 SVG/截图不参与。脚本自动备份原文件到 `backup/`。
+4. **校验**：`zipfile` 查 `xl/media/*` 数量 = 入表图片数；有 Excel COM 时读 `Shapes` 数量与 `TopLeftCell`（应为 `F2..`，宽高 ≈ 69×69pt、`RowHeight` 78）；可 `ExportAsFixedFormat` 导出 PDF 查 `/Subtype /Image` 数量确认渲染。
+5. **可追溯**：单元格只放图，URL 仍保留在批次 `data/` 与「产品链接」列；`README` 注明缩略图规则。
 
 ## 三、GitHub 推送契约（强制）
 
@@ -101,4 +109,5 @@ node "C:/Users/Administrator/.workbuddy/plugins/cache/workbuddy-builtin/workbudd
 - **目标工作簿**：**待用户提供新表链接后回填**（用户 2027-01-02 明确会重新给飞书表格；收到链接后把 URL 与 token 写入 SKILL.md 第 14 条与本文件）。
 - **上传内容**：本次单平台单品类抓取的全部入表产品，按价格档建子表：`<平台>-<品类>-40-100`、`<平台>-<品类>-100-200`、`<平台>-<品类>-200+`；可附 `入局评估` 子表。
 - **写入方式**：`lark-cli sheets --as user`，先 `+workbook-info` 查子表；新建子表、保留已有数据不覆盖；`+table-put --sheets @payload.json --styles @styles.json` 一次写入；仅全数值列设数值类型，含 `/` 列设文本保真；表头蓝底白字加粗、全表自动换行+顶端对齐、行高 `auto`、冻结首行；列宽按版面规格逐列像素写入；写后 `+csv-get` / `+sheet-info --include col_widths,row_heights,frozen` 回读首、中、末行与列宽行高。
+- **产品图（v2.2.0）**：`产品图` 列不再写 URL 文本，改用 `lark-cli sheets +cells-set-image --url <表链接> --sheet-name <子表> --range F2 --image <thumbs/ASIN.jpg>` 逐格嵌图（单元格内嵌图，不遮挡表格；先 `+cols-resize` 把该列设 ≈110px、行高设 78pt，该列与行高的设置方式随飞书版本以回读为准）。
 - **授权过期**：`lark-cli auth login --domain sheets --no-wait --json` → `lark-cli auth qrcode` 生成二维码 → 交用户授权 → `lark-cli auth login --device-code <device_code>` → 继续写入；不得静默跳过。
