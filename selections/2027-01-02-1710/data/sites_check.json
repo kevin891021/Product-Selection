@@ -1,0 +1,146 @@
+{
+ "tikibrand.com": {
+  "registration": "2009-12-17",
+  "html_len": 887194,
+  "signals": {
+   "shopify": true,
+   "cart": true,
+   "reviews": true,
+   "newsletter": true,
+   "bundle": true,
+   "coupon": true,
+   "returns": true,
+   "currency": true
+  },
+  "title": "Smokeless Fire Pits, Outdoor Torches &amp; Mosquito Repellent\n\n            &ndash;\n            TIKI Brand"
+ },
+ "thebluerooster.com": {
+  "registration": "1998-11-07",
+  "html_len": 217655,
+  "signals": {
+   "shopify": false,
+   "cart": true,
+   "reviews": true,
+   "newsletter": true,
+   "bundle": true,
+   "coupon": false,
+   "returns": true,
+   "currency": true
+  },
+  "title": "The Blue Rooster Cast Aluminum Chimineas - The Blue Rooster Company"
+ },
+ "sunnydazedecor.com": {
+  "registration": "2014-07-24",
+  "html_len": 262625,
+  "signals": {
+   "shopify": true,
+   "cart": true,
+   "reviews": true,
+   "newsletter": true,
+   "bundle": true,
+   "coupon": false,
+   "returns": true,
+   "currency": true
+  },
+  "title": "Sunnydaze Decor | Official Brand Website | Free Shipping"
+ },
+ "usfireplacestore.com": {
+  "registration": "2019-03-31",
+  "html_len": 720304,
+  "signals": {
+   "shopify": true,
+   "cart": true,
+   "reviews": true,
+   "newsletter": true,
+   "bundle": true,
+   "coupon": false,
+   "returns": true,
+   "currency": true
+  },
+  "title": "US Fireplace Store - America&#39;s Largest Selection of Hearth Products"
+ },
+ "flameandflagstone.com": {
+  "registration": "",
+  "html_len": 160504,
+  "signals": {
+   "shopify": false,
+   "cart": false,
+   "reviews": true,
+   "newsletter": false,
+   "bundle": false,
+   "coupon": false,
+   "returns": false,
+   "currency": false
+  },
+  "title": "Best Patio Heaters | Flame &amp; Flagstone"
+ },
+ "woodlanddirect.com": {
+  "registration": "2004-05-17",
+  "html_len": 0,
+  "signals": {},
+  "title": ""
+ },
+ "safavieh.com": {
+  "registration": "1997-02-20",
+  "html_len": 0,
+  "signals": {},
+  "title": ""
+ },
+ "balioutdoors.com": {
+  "registration": "2025-07-20",
+  "html_len": 312370,
+  "signals": {
+   "shopify": true,
+   "cart": true,
+   "reviews": true,
+   "newsletter": true,
+   "bundle": true,
+   "coupon": false,
+   "returns": true,
+   "currency": true
+  },
+  "title": "Bali Outdoors® | Premium Fire Pits, Patio Heaters &amp; Furniture"
+ },
+ "vevor.com": {
+  "registration": "2009-12-28",
+  "html_len": 1199843,
+  "signals": {
+   "shopify": false,
+   "cart": true,
+   "reviews": true,
+   "newsletter": true,
+   "bundle": false,
+   "coupon": false,
+   "returns": false,
+   "currency": true
+  },
+  "title": "VEVOR｜Upgrade. The Home Creator Way"
+ },
+ "wayfair.com": {
+  "registration": "2004-06-16",
+  "html_len": 0,
+  "signals": {},
+  "title": ""
+ },
+ "realflame.com": {
+  "registration": "1998-04-29",
+  "html_len": 0,
+  "signals": {},
+  "title": ""
+ },
+ "allenandrothco.com": {
+  "registration": "2025-11-04",
+  "html_len": 345927,
+  "signals": {
+   "shopify": false,
+   "cart": false,
+   "reviews": false,
+   "newsletter": false,
+   "bundle": false,
+   "coupon": false,
+   "returns": true,
+   "currency": false
+  },
+  "title": "Allen + Roth Official Website"
+ }
+}
