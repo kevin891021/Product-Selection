@@ -1,0 +1,684 @@
+{
+ "cat-furniture/root|B096S3QHWL": {
+  "node": "cat-furniture/root",
+  "rank": "#1",
+  "list_price": "$22.99",
+  "badge": "20K+ bought in past month",
+  "price": "$22.99",
+  "title": "Mora Pets Self Warming Cat Bed Self Heating Cat Dog Mat Pet Pad Extra Warm"
+ },
+ "cat-furniture/root|B08CXGYW1Q": {
+  "node": "cat-furniture/root",
+  "rank": "#2",
+  "list_price": "$39.99",
+  "badge": "8K+ bought in past month",
+  "price": "$39.99",
+  "title": "Bedsure Calming Dog Bed Medium Size Dog Donut Washable Pet Bed,30ins Camel"
+ },
+ "cat-furniture/root|B0FGCSYPXY": {
+  "node": "cat-furniture/root",
+  "rank": "#3",
+  "list_price": "$12.59",
+  "badge": "10K+ bought in past month",
+  "price": "$12.59",
+  "title": "Self Warming Cat Bed, Upgraded Thermal Mat for Cats, 16 x 20 in"
+ },
+ "cat-furniture/root|B0D4VDDQV3": {
+  "node": "cat-furniture/root",
+  "rank": "#4",
+  "list_price": "$21.99",
+  "badge": "10K+ bought in past month",
+  "price": "$21.99",
+  "title": "EHEYCIGA Cardboard Cat Scratcher for Indoor Cats, 26.8 Inch, Brown"
+ },
+ "cat-furniture/root|B0BLKN98V6": {
+  "node": "cat-furniture/root",
+  "rank": "#5",
+  "list_price": "$29.99",
+  "badge": "5K+ bought in past month",
+  "price": "$29.99",
+  "title": "Dog Stairs for Small Dogs and Cats,3-Step Pet Ramp for Bed & Couch"
+ },
+ "cat-furniture/root|B0HKFT248R": {
+  "node": "cat-furniture/root",
+  "rank": "#6",
+  "list_price": "$33.79",
+  "badge": "3K+ bought in past month",
+  "price": "$33.79",
+  "title": "DUMOS 44 Inch Small Cat Tree for Cats, Cute Cats Tower with Scratching Post"
+ },
+ "cat-furniture/root|B0B2NKLVCS": {
+  "node": "cat-furniture/root",
+  "rank": "#7",
+  "list_price": "$21.79",
+  "badge": "10K+ bought in past month",
+  "price": "$21.79",
+  "title": "FUKUMARU Cat Scratcher, 26.8 Inch L Shaped Cat Scratch Pad for Indoor Cats"
+ },
+ "cat-furniture/root|B07G3GVBV7": {
+  "node": "cat-furniture/root",
+  "rank": "#8",
+  "list_price": "$22.39",
+  "badge": "8K+ bought in past month",
+  "price": "$22.39",
+  "title": "Amazon Basics Cat Scratching Post for Indoor Cats & Kittens, Medium (31.5\"H), Cat Furniture with Dangling Ball Toy, Grey"
+ },
+ "cat-furniture/root|B0F9FD3115": {
+  "node": "cat-furniture/root",
+  "rank": "#9",
+  "list_price": "$21.99",
+  "badge": "7K+ bought in past month",
+  "price": "$21.99",
+  "title": "Zakkart SnugCloud Foldable Cat Window Perch (Cream White, M)"
+ },
+ "cat-furniture/root|B0B7RQTSB7": {
+  "node": "cat-furniture/root",
+  "rank": "#10",
+  "list_price": "$35.99",
+  "badge": "9K+ bought in past month",
+  "price": "$35.99",
+  "title": "Heybly Cat Tree with Toy, 43.3 inch Cat Tower for Indoor Cats HCT004SG"
+ },
+ "cat-furniture/trees|B0HKFT248R": {
+  "node": "cat-furniture/trees",
+  "rank": "#1",
+  "list_price": "$33.79",
+  "badge": "3K+ bought in past month",
+  "price": "$33.79",
+  "title": "DUMOS 44 Inch Small Cat Tree for Cats, Cute Cats Tower with Scratching Post"
+ },
+ "cat-furniture/trees|B0B7RQTSB7": {
+  "node": "cat-furniture/trees",
+  "rank": "#2",
+  "list_price": "$35.99",
+  "badge": "9K+ bought in past month",
+  "price": "$35.99",
+  "title": "Heybly Cat Tree with Toy, 43.3 inch Cat Tower for Indoor Cats HCT004SG"
+ },
+ "cat-furniture/trees|B0D2HMV3S6": {
+  "node": "cat-furniture/trees",
+  "rank": "#3",
+  "list_price": "$38.99",
+  "badge": "7K+ bought in past month",
+  "price": "$38.99",
+  "title": "FDW | 54\" Cat Tree Tower | Dark Gray | Multi-Level Indoor Activity Center"
+ },
+ "cat-furniture/trees|B07G3GVBV7": {
+  "node": "cat-furniture/trees",
+  "rank": "#4",
+  "list_price": "$22.39",
+  "badge": "8K+ bought in past month",
+  "price": "$22.39",
+  "title": "Amazon Basics Cat Scratching Post for Indoor Cats & Kittens, Medium (31.5\"H), Cat Furniture with Dangling Ball Toy, Grey"
+ },
+ "cat-furniture/trees|B084YZWS2C": {
+  "node": "cat-furniture/trees",
+  "rank": "#5",
+  "list_price": "$39.99",
+  "badge": "5K+ bought in past month",
+  "price": "$39.99",
+  "title": "YUNIQUE Cat Tree with Cat Condo and Big Hammock, Grey"
+ },
+ "cat-furniture/trees|B0D8J6HW21": {
+  "node": "cat-furniture/trees",
+  "rank": "#6",
+  "list_price": "$39.99",
+  "badge": "2K+ bought in past month",
+  "price": "$39.99",
+  "title": "28\" Cat Tree, Large Bed for Big Cats, Small Cat Tower with Soft Perch for Window Viewing, Stable Cat Tree Tower, Cat Scratching Post with Hammock, Removable Cover-Gray"
+ },
+ "cat-furniture/trees|B0DGKR5MMP": {
+  "node": "cat-furniture/trees",
+  "rank": "#7",
+  "list_price": "$99.99",
+  "err": "name 'a' is not defined"
+ },
+ "cat-furniture/trees|B0CNSWH1SQ": {
+  "node": "cat-furniture/trees",
+  "rank": "#8",
+  "list_price": "$26.49",
+  "badge": "5K+ bought in past month",
+  "price": "$26.49",
+  "title": "TWDEPART Cat Tree Tower with Cat Scratching Post for Indoor Cats, Activity Centre Climbing Tree with Scratching Board and Playful Toy Balls, Grey"
+ },
+ "cat-furniture/trees|B07GL45JHQ": {
+  "node": "cat-furniture/trees",
+  "rank": "#9",
+  "list_price": "$25.19",
+  "badge": "2K+ bought in past month",
+  "price": "$25.19",
+  "title": "Amazon Basics Sturdy Cat Condo Tower with Hammock Bed"
+ },
+ "cat-furniture/trees|B0FJRL5WT6": {
+  "node": "cat-furniture/trees",
+  "rank": "#10",
+  "list_price": "$25.99",
+  "badge": "1K+ bought in past month",
+  "price": "$25.99",
+  "title": "Cat Tree, Cloud Cat Tower with Soft Bed, Cat Scratching Post & Pad with Larger Perch for Window Viewing, Small Cat Tree with Cute Toys, Bonus Catnip"
+ },
+ "cat-furniture/houses-condos|B01ERDD7PK": {
+  "node": "cat-furniture/houses-condos",
+  "rank": "#1",
+  "list_price": "$61.42",
+  "err": "name 'a' is not defined"
+ },
+ "cat-furniture/houses-condos|B08CY5VR5W": {
+  "node": "cat-furniture/houses-condos",
+  "rank": "#2",
+  "list_price": "$29.99",
+  "badge": "4K+ bought in past month",
+  "price": "$29.99",
+  "title": "Bedsure Cat House Bed for Indoor Cats with Fluffy Ball and Scratch Pad,Grey"
+ },
+ "cat-furniture/houses-condos|B0HG8N4RFZ": {
+  "node": "cat-furniture/houses-condos",
+  "rank": "#3",
+  "list_price": "$37.79",
+  "badge": "200+ bought in past month",
+  "price": "$37.79",
+  "title": "Insulated Outdoor Cat House Weatherproof for Multiple Cats, Grey"
+ },
+ "cat-furniture/houses-condos|B0HFJ3ZK8M": {
+  "node": "cat-furniture/houses-condos",
+  "rank": "#4",
+  "list_price": "$41.39",
+  "err": "name 'a' is not defined"
+ },
+ "cat-furniture/houses-condos|B0BYDSTPD1": {
+  "node": "cat-furniture/houses-condos",
+  "rank": "#5",
+  "list_price": "$89.99",
+  "err": "name 'a' is not defined"
+ },
+ "cat-furniture/houses-condos|B0C5J5LFCX": {
+  "node": "cat-furniture/houses-condos",
+  "rank": "#6",
+  "list_price": "$38.99",
+  "badge": "1K+ bought in past month",
+  "price": "$38.99",
+  "title": "Outdoor Cat House for Feral Cats,Weatherproof & Insulated"
+ },
+ "cat-furniture/houses-condos|B0H4YR68ST": {
+  "node": "cat-furniture/houses-condos",
+  "rank": "#7",
+  "list_price": "$116.44",
+  "err": "name 'a' is not defined"
+ },
+ "cat-furniture/houses-condos|B0FBLQ625N": {
+  "node": "cat-furniture/houses-condos",
+  "rank": "#8",
+  "list_price": "$29.99",
+  "badge": "",
+  "price": "$29.99",
+  "title": "Tailtastic Weatherproof Outdoor Cat House Seamless Leakproof Bottom"
+ },
+ "cat-furniture/houses-condos|B0FGQCZBWQ": {
+  "node": "cat-furniture/houses-condos",
+  "rank": "#9",
+  "list_price": "$86.99",
+  "err": "name 'a' is not defined"
+ },
+ "cat-furniture/houses-condos|B0CZJQY6H6": {
+  "node": "cat-furniture/houses-condos",
+  "rank": "#10",
+  "list_price": "$23.99",
+  "badge": "1K+ bought in past month",
+  "price": "$23.99",
+  "title": "Cat Houses for Indoor Cats - Large Cat Bed Cave with Scratch Pad and Fluffy Ball, Foldable Cat Condo Hideaway with Reversible Cushion for Multi Small Pet, Dark Grey"
+ },
+ "cat-furniture/beds|B08CXGYW1Q": {
+  "node": "cat-furniture/beds",
+  "rank": "#1",
+  "list_price": "$39.99",
+  "badge": "8K+ bought in past month",
+  "price": "$39.99",
+  "title": "Bedsure Calming Dog Bed Medium Size Dog Donut Washable Pet Bed,30ins Camel"
+ },
+ "cat-furniture/beds|B0BYDWDF6N": {
+  "node": "cat-furniture/beds",
+  "rank": "#2",
+  "list_price": "$69.99",
+  "err": "name 'a' is not defined"
+ },
+ "cat-furniture/beds|B07MFYSKCL": {
+  "node": "cat-furniture/beds",
+  "rank": "#3",
+  "list_price": "$15.98",
+  "badge": "4K+ bought in past month",
+  "price": "$15.98",
+  "title": "Love's cabin Round Donut Cat and Dog Cushion Bed, 20in Bed for Cats or Small Dogs, Anti-Slip & Water-Resistant Bottom, Super Soft Durable Fabric Pet Beds, Washable Luxury Cat & Dog Bed Gray"
+ },
+ "cat-furniture/beds|B0FSLXNL38": {
+  "node": "cat-furniture/beds",
+  "rank": "#4",
+  "list_price": "$36.99",
+  "badge": "4K+ bought in past month",
+  "price": "$36.99",
+  "title": "Instinct Basket, Stimuli Handwoven Cat Basket for Cats, Large"
+ },
+ "cat-furniture/beds|B0DC6GXD1Y": {
+  "node": "cat-furniture/beds",
+  "rank": "#5",
+  "list_price": "$23.99",
+  "badge": "800+ bought in past month",
+  "price": "$23.99",
+  "title": "Stimuli Handwoven Cat Basket, Instinct Basket for Cats Basket Bed"
+ },
+ "cat-furniture/beds|B08S3564FL": {
+  "node": "cat-furniture/beds",
+  "rank": "#6",
+  "list_price": "$17.99",
+  "badge": "4K+ bought in past month",
+  "price": "$17.99",
+  "title": "Small Dog Bed for Small Dogs, Cat Beds for Indoor Cats, Pet Bed for Puppy and Kitty, Extra Soft & Machine Washable with Anti-Slip & Water-Resistant Oxford Bottom, Grey, 20 inches"
+ },
+ "cat-furniture/beds|B07P6DQMQ4": {
+  "node": "cat-furniture/beds",
+  "rank": "#7",
+  "list_price": "$25.02",
+  "badge": "1K+ bought in past month",
+  "price": "$25.02",
+  "title": "Best Friends by Sheri Original Calming Donut Dog Bed, Taupe, Medium, 30\""
+ },
+ "cat-furniture/beds|B06XF6VH2N": {
+  "node": "cat-furniture/beds",
+  "rank": "#8",
+  "list_price": "$16.99",
+  "badge": "3K+ bought in past month",
+  "price": "$16.99",
+  "title": "FurHaven ThermaNAP Self Warming Cat Mat, Dog Bed for Crates with Self-Warming Technology for Cozy Rest, Fully Machine Washable, Small, Plush Faux Fur, Gray"
+ },
+ "cat-furniture/beds|B0DNJ7L127": {
+  "node": "cat-furniture/beds",
+  "rank": "#9",
+  "list_price": "$39.09",
+  "badge": "1K+ bought in past month",
+  "price": "$39.09",
+  "title": "FUKUMARU Dog Couch Bed, Corduroy Cozy Cat Bed, Waterproof, Washable cover"
+ },
+ "cat-furniture/beds|B0HL1R6NP6": {
+  "node": "cat-furniture/beds",
+  "rank": "#10",
+  "list_price": "$79.95",
+  "err": "name 'a' is not defined"
+ },
+ "cat-furniture/scratching-posts|B07G3GVBV7": {
+  "node": "cat-furniture/scratching-posts",
+  "rank": "#1",
+  "list_price": "$22.39",
+  "badge": "8K+ bought in past month",
+  "price": "$22.39",
+  "title": "Amazon Basics Cat Scratching Post for Indoor Cats & Kittens, Medium (31.5\"H), Cat Furniture with Dangling Ball Toy, Grey"
+ },
+ "cat-furniture/scratching-posts|B0921RR2Y5": {
+  "node": "cat-furniture/scratching-posts",
+  "rank": "#2",
+  "list_price": "$18.87",
+  "badge": "3K+ bought in past month",
+  "price": "$18.87",
+  "title": "MECOOL Cat Scratching Post Premium Basics Kitten Scratcher Sisal Scratch Posts with Hanging Ball 22in for Kittens or Smaller Cats (22 inches for Kitten, Beige)"
+ },
+ "cat-furniture/scratching-posts|B0BML72176": {
+  "node": "cat-furniture/scratching-posts",
+  "rank": "#3",
+  "list_price": "$21.99",
+  "badge": "4K+ bought in past month",
+  "price": "$21.99",
+  "title": "ANWA 32\" Tall Sisal Cat Scratching Posts Tree for Indoor Cats Adults, Beige"
+ },
+ "cat-furniture/scratching-posts|B000634MH8": {
+  "node": "cat-furniture/scratching-posts",
+  "rank": "#4",
+  "list_price": "$69.99",
+  "err": "name 'a' is not defined"
+ },
+ "cat-furniture/scratching-posts|B0CK2NJ1V5": {
+  "node": "cat-furniture/scratching-posts",
+  "rank": "#5",
+  "list_price": "$34.99",
+  "badge": "2K+ bought in past month",
+  "price": "$34.99",
+  "title": "34-Inch Tall Cat Scratching Post for Large Cats, Stable Base, Gray"
+ },
+ "cat-furniture/scratching-posts|B0FF41HCD4": {
+  "node": "cat-furniture/scratching-posts",
+  "rank": "#6",
+  "list_price": "$17.99",
+  "badge": "2K+ bought in past month",
+  "price": "$17.99",
+  "title": "Cat Scratching Post, Cat Scratchers for Indoor Cats with Toys"
+ },
+ "cat-furniture/scratching-posts|B0B5SQMMJK": {
+  "node": "cat-furniture/scratching-posts",
+  "rank": "#7",
+  "list_price": "$39.99",
+  "badge": "1K+ bought in past month",
+  "price": "$39.99",
+  "title": "Cat Scratching Post for Indoor Cats, 32Inch Sisal Cat Scratcher, Beige"
+ },
+ "cat-furniture/scratching-posts|B0DHD46HPM": {
+  "node": "cat-furniture/scratching-posts",
+  "rank": "#8",
+  "list_price": "$25.99",
+  "badge": "2K+ bought in past month",
+  "price": "$25.99",
+  "title": "Cat Scratching Post, Sisal Scratcher with Enrichment Toys for Indoor Cats"
+ },
+ "cat-furniture/scratching-posts|B0H3K818F2": {
+  "node": "cat-furniture/scratching-posts",
+  "rank": "#9",
+  "list_price": "$32.99",
+  "badge": "1K+ bought in past month",
+  "price": "$32.99",
+  "title": "Tall Cat Scratching Post: 33 Inch Sisal for Indoor Cats, Brown"
+ },
+ "cat-furniture/scratching-posts|B07GL45JHQ": {
+  "node": "cat-furniture/scratching-posts",
+  "rank": "#10",
+  "list_price": "$25.19",
+  "badge": "2K+ bought in past month",
+  "price": "$25.19",
+  "title": "Amazon Basics Sturdy Cat Condo Tower with Hammock Bed"
+ },
+ "cat-enclosures/playpens|B0CFQQN6KP": {
+  "node": "cat-enclosures/playpens",
+  "rank": "#1",
+  "list_price": "$16.99",
+  "badge": "7K+ bought in past month",
+  "price": "$16.99",
+  "title": "Sieidihit Dog Cat Pet Playpen Puppy Crate Cage Indoor Outdoor, Small Grey"
+ },
+ "cat-enclosures/playpens|B09VDVF995": {
+  "node": "cat-enclosures/playpens",
+  "rank": "#2",
+  "list_price": "$14.97",
+  "badge": "1K+ bought in past month",
+  "price": "$14.97",
+  "title": "GOOZII Pet Cat Playpen for Indoor Cats Enclosed, Portable Foldable Dog Playpen Outdoor Tent Crate Cage with Zipper Top Cover Door for Kitten Puppy Outside Rv Car Camper (Small Size, Pink)"
+ },
+ "cat-enclosures/playpens|B0CW65NN1D": {
+  "node": "cat-enclosures/playpens",
+  "rank": "#3",
+  "list_price": "$29.99",
+  "badge": "",
+  "price": "$29.99",
+  "title": "Tailtastic Large Cat Playpen with Separate Areas,Outdoo&Indoor Cat Enclosures,Portable Pet Playpen for Indoor Cats,Puppy and Small Animals, Dog Playpen with Carrybag."
+ },
+ "cat-enclosures/playpens|B0CW67B1YH": {
+  "node": "cat-enclosures/playpens",
+  "rank": "#4",
+  "list_price": "$22.99",
+  "badge": "500+ bought in past month",
+  "price": "$22.99",
+  "title": "Tailtastic Pet Playpen with Surround Tunnel, Outdoor/Indoor Cat Playpen with Breathable Soft Sides，Tailtastic Cat Enclosure Tent for Small Animals, Portable Tent with Carry Bag (Medium)"
+ },
+ "cat-enclosures/playpens|B0HLK8DQ5T": {
+  "node": "cat-enclosures/playpens",
+  "rank": "#5",
+  "list_price": "$55.19",
+  "err": "name 'a' is not defined"
+ },
+ "cat-enclosures/playpens|B0GFN3GQ6W": {
+  "node": "cat-enclosures/playpens",
+  "rank": "#6",
+  "list_price": "$59.98",
+  "err": "name 'a' is not defined"
+ },
+ "cat-enclosures/playpens|B0HNRXPGDZ": {
+  "node": "cat-enclosures/playpens",
+  "rank": "#7",
+  "list_price": "$35.99",
+  "badge": "1K+ bought in past month",
+  "price": "$35.99",
+  "title": "360 Panoramic Pop-Up Rolling Cat Playpen Ball Cage for Outside, Outdoor Cat Enclosure Ball, 1 Pack"
+ },
+ "cat-enclosures/playpens|B0D8KRPJ7J": {
+  "node": "cat-enclosures/playpens",
+  "rank": "#8",
+  "list_price": "$25.99",
+  "badge": "400+ bought in past month",
+  "price": "$25.99",
+  "title": "Foldable Cat Playpen, Indoor Cat Cage Cat Crate for Small Pets Pink"
+ },
+ "cat-enclosures/playpens|B0GLNKLMWB": {
+  "node": "cat-enclosures/playpens",
+  "rank": "#9",
+  "list_price": "$36.99",
+  "badge": "400+ bought in past month",
+  "price": "$36.99",
+  "title": "2-Room Cat Playpen with Separate Litter Box Area"
+ },
+ "cat-enclosures/playpens|B0DPBW2V55": {
+  "node": "cat-enclosures/playpens",
+  "rank": "#10",
+  "list_price": "$32.99",
+  "badge": "500+ bought in past month",
+  "price": "$32.99",
+  "title": "Tailtastic Indoor/Outdoor Cat Playpen with Surround Tunnel 2 Zones Grey"
+ },
+ "cat-enclosures/enclosures|B078NJM2CT": {
+  "node": "cat-enclosures/enclosures",
+  "rank": "#1",
+  "list_price": "$39.99",
+  "badge": "2K+ bought in past month",
+  "price": "$39.99",
+  "title": "Cat Cave – Natural Wool Self-Warming Enclosure for Indoor Cats"
+ },
+ "cat-enclosures/enclosures|B0FD394ZCG": {
+  "node": "cat-enclosures/enclosures",
+  "rank": "#2",
+  "list_price": "$39.99",
+  "badge": "800+ bought in past month",
+  "price": "$39.99",
+  "title": "Cat Cage(for Kitten), 3-Tier DIY Catio Cat Enclosures, 24\"x16\"x 36\""
+ },
+ "cat-enclosures/enclosures|B07CMY5Y1P": {
+  "node": "cat-enclosures/enclosures",
+  "rank": "#3",
+  "list_price": "$99.99",
+  "err": "name 'a' is not defined"
+ },
+ "cat-enclosures/enclosures|B0HPFMCX6H": {
+  "node": "cat-enclosures/enclosures",
+  "rank": "#4",
+  "list_price": "$29.99",
+  "badge": "400+ bought in past month",
+  "price": "$29.99",
+  "title": "Outdoor Cat Enclosure, 27.6 in Rolling Mesh Cat Ball Cage, Black"
+ },
+ "cat-enclosures/enclosures|B0HP9Y2XHM": {
+  "node": "cat-enclosures/enclosures",
+  "rank": "#5",
+  "list_price": "$35.99",
+  "badge": "600+ bought in past month",
+  "price": "$35.99",
+  "title": "Cat Hamster Ball for Outside, 27\" Cat Enclosure Rolling Exercise Mesh Cage"
+ },
+ "cat-enclosures/enclosures|B0GYPBGMNR": {
+  "node": "cat-enclosures/enclosures",
+  "rank": "#6",
+  "list_price": "$139.99",
+  "err": "name 'a' is not defined"
+ },
+ "cat-enclosures/enclosures|B0CHVNC1MR": {
+  "node": "cat-enclosures/enclosures",
+  "rank": "#7",
+  "list_price": "$59.99",
+  "err": "name 'a' is not defined"
+ },
+ "cat-enclosures/enclosures|B0DHGG3RZB": {
+  "node": "cat-enclosures/enclosures",
+  "rank": "#8",
+  "list_price": "$139.99",
+  "err": "name 'a' is not defined"
+ },
+ "cat-enclosures/enclosures|B0FX59BL1N": {
+  "node": "cat-enclosures/enclosures",
+  "rank": "#9",
+  "list_price": "$39.97",
+  "badge": "200+ bought in past month",
+  "price": "$39.97",
+  "title": "Merino Wool Cat Cave, Foldable Hideaway Pod, 100% Merino Wool"
+ },
+ "cat-enclosures/enclosures|B0FD3BG6P5": {
+  "node": "cat-enclosures/enclosures",
+  "rank": "#10",
+  "list_price": "$55.99",
+  "err": "name 'a' is not defined"
+ },
+ "cat-furniture/sofas|B0D31SZC4L": {
+  "node": "cat-furniture/sofas",
+  "rank": "#1",
+  "list_price": "$35.99",
+  "badge": "2K+ bought in past month",
+  "price": "$35.99",
+  "title": "Bedsure ComfyFleece® Shown on TV Fluffy Cute Cat Couch for Pets,24in Cream"
+ },
+ "cat-furniture/sofas|B0F2LR49NS": {
+  "node": "cat-furniture/sofas",
+  "rank": "#2",
+  "list_price": "$29.99",
+  "badge": "",
+  "price": "$29.99",
+  "title": "Orthopedic Cat Couch Bed for Indoor Cats, Removable Washable Cover"
+ },
+ "cat-furniture/sofas|B0FP27NWSJ": {
+  "node": "cat-furniture/sofas",
+  "rank": "#3",
+  "list_price": "$42.99",
+  "err": "name 'a' is not defined"
+ },
+ "cat-furniture/sofas|B0DJ2N6V4V": {
+  "node": "cat-furniture/sofas",
+  "rank": "#4",
+  "list_price": "$27.99",
+  "badge": "100+ bought in past month",
+  "price": "$27.99",
+  "title": "Cute Couch Bed for Pets, Supportive Cat Sofa for Indoor Cats, Small Dog Sofa Bed for Small Dogs, Grey, 24 inches"
+ },
+ "cat-furniture/sofas|B0FT2ZM7Y5": {
+  "node": "cat-furniture/sofas",
+  "rank": "#5",
+  "list_price": "$36.99",
+  "badge": "100+ bought in past month",
+  "price": "$36.99",
+  "title": "Cat Couch Bed, Cute Pet Sofa for Indoor Cats, 26\"x15\", Dusty Pink"
+ },
+ "cat-furniture/sofas|B0H73LDLYG": {
+  "node": "cat-furniture/sofas",
+  "rank": "#6",
+  "list_price": "$32.99",
+  "badge": "100+ bought in past month",
+  "price": "$32.99",
+  "title": "Elevated Cat Couch Bed for Indoor Cats, Metal Frame Cat Sofa Up to 60 Lbs"
+ },
+ "cat-furniture/sofas|B0HGXXTVYL": {
+  "node": "cat-furniture/sofas",
+  "rank": "#7",
+  "list_price": "$59.99",
+  "err": "name 'a' is not defined"
+ },
+ "cat-furniture/sofas|B0H4VCNTSD": {
+  "node": "cat-furniture/sofas",
+  "rank": "#8",
+  "list_price": "$32.99",
+  "badge": "100+ bought in past month",
+  "price": "$32.99",
+  "title": "Pawaboo Elevated Cat Couch Bed for Indoor Cats, Sturdy Metal Frame Cat Sofa"
+ },
+ "cat-furniture/sofas|B0HK3VPYPF": {
+  "node": "cat-furniture/sofas",
+  "rank": "#9",
+  "list_price": "$25.99",
+  "badge": "100+ bought in past month",
+  "price": "$25.99",
+  "title": "Sofa Shaped Cat Scratching Couch, Christmas Theme Thick Scratching Cardboard, Lounge Bed for Indoor Cat Rest&Play,Cat Sofa Scratcher Pad (24 \"L X 12\" W X 11\" H)"
+ },
+ "cat-furniture/sofas|B0HKJBCWRM": {
+  "node": "cat-furniture/sofas",
+  "rank": "#10",
+  "list_price": "$37.99",
+  "badge": "100+ bought in past month",
+  "price": "$37.99",
+  "title": "Elevated Modern Cat Couch for Small Medium Cats, Wooden Backrest Pet Sofa"
+ },
+ "cat-furniture/stairs-steps|B0BLKN98V6": {
+  "node": "cat-furniture/stairs-steps",
+  "rank": "#1",
+  "list_price": "$29.99",
+  "badge": "5K+ bought in past month",
+  "price": "$29.99",
+  "title": "Dog Stairs for Small Dogs and Cats,3-Step Pet Ramp for Bed & Couch"
+ },
+ "cat-furniture/stairs-steps|B0DP3HP256": {
+  "node": "cat-furniture/stairs-steps",
+  "rank": "#2",
+  "list_price": "$24.99",
+  "badge": "3K+ bought in past month",
+  "price": "$24.99",
+  "title": "AKC 4-Step Pet Stairs for Small Dogs & Cats, 16 in High, Removable Cover"
+ },
+ "cat-furniture/stairs-steps|B0F1XN2X7Y": {
+  "node": "cat-furniture/stairs-steps",
+  "rank": "#3",
+  "list_price": "$21.99",
+  "badge": "800+ bought in past month",
+  "price": "$21.99",
+  "title": "Litter Box Step, Litter Box Ramp/Catcher with Wooden Base, Anti-Tracking & Easy to Clean, Ideal for Small & Elderly Cats 11.8\"x7.9\"x3.6\" (Gray)"
+ },
+ "cat-furniture/stairs-steps|B0GWHFR9SR": {
+  "node": "cat-furniture/stairs-steps",
+  "rank": "#4",
+  "list_price": "$32.99",
+  "badge": "1K+ bought in past month",
+  "price": "$32.99",
+  "title": "EHEYCIGA 3-Step Curved Dog Stairs for Small Dogs & Cats 14\" H, Grey"
+ },
+ "cat-furniture/stairs-steps|B0C18JDZHP": {
+  "node": "cat-furniture/stairs-steps",
+  "rank": "#5",
+  "list_price": "$29.99",
+  "badge": "700+ bought in past month",
+  "price": "$29.99",
+  "title": "Dog Stairs for Bed with Storage, 17.1\"Dog 3-Steps for Couch"
+ },
+ "cat-furniture/stairs-steps|B0G6DFVKDD": {
+  "node": "cat-furniture/stairs-steps",
+  "rank": "#6",
+  "list_price": "$26.99",
+  "badge": "400+ bought in past month",
+  "price": "$26.99",
+  "title": "Adjustable 2 Step Litter Box Step, Cat Litter Box Ramp/Catcher, Light Grey"
+ },
+ "cat-furniture/stairs-steps|B0DRVLPQ15": {
+  "node": "cat-furniture/stairs-steps",
+  "rank": "#7",
+  "list_price": "$69.79",
+  "badge": "",
+  "price": "$69.79",
+  "title": "FUKUMARU Cat Wall Shelves, 4 in 1 Set, Beige"
+ },
+ "cat-furniture/stairs-steps|B0DLN4NXWY": {
+  "node": "cat-furniture/stairs-steps",
+  "rank": "#8",
+  "list_price": "$42.99",
+  "err": "name 'a' is not defined"
+ },
+ "cat-furniture/stairs-steps|B0HBJP38K6": {
+  "node": "cat-furniture/stairs-steps",
+  "rank": "#9",
+  "list_price": "$29.99",
+  "badge": "100+ bought in past month",
+  "price": "$29.99",
+  "title": "Dog Stairs for Small Dogs & Cats, 3-Step Pet Stairs Ramp for Couch, 15.7\" H"
+ },
+ "cat-furniture/stairs-steps|B0F84FX8HB": {
+  "node": "cat-furniture/stairs-steps",
+  "rank": "#10",
+  "list_price": "$31.34",
+  "badge": "300+ bought in past month",
+  "price": "$31.34",
+  "title": "Dog Stairs for Small Dogs, 3-Step Pet Steps for Couch Sofa, Grey"
+ }
+}

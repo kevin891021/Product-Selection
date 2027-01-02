@@ -1,0 +1,310 @@
+{
+ "maupets.com": {
+  "registration": "2019-08-16",
+  "html_len": 787166,
+  "signals": {
+   "shopify": true,
+   "cart": true,
+   "reviews": true,
+   "newsletter": true,
+   "bundle": true,
+   "coupon": false,
+   "returns": true,
+   "currency": true
+  },
+  "title": "Modern Cat Furniture, Luxury Cat Tree, Luxury Cat Beds"
+ },
+ "therefinedfeline.com": {
+  "registration": "2005-01-24",
+  "html_len": 486645,
+  "signals": {
+   "shopify": true,
+   "cart": true,
+   "reviews": true,
+   "newsletter": true,
+   "bundle": true,
+   "coupon": false,
+   "returns": true,
+   "currency": true
+  },
+  "title": "Modern Cat Furniture on Sale | Cat Trees, Litter Box Furniture"
+ },
+ "tuftandpaw.com": {
+  "registration": "2016-09-26",
+  "html_len": 1026790,
+  "signals": {
+   "shopify": true,
+   "cart": true,
+   "reviews": true,
+   "newsletter": true,
+   "bundle": true,
+   "coupon": true,
+   "returns": true,
+   "currency": true
+  },
+  "title": "Tuft and Paw\n &ndash; Tuft &amp; Paw"
+ },
+ "cattreeking.com": {
+  "registration": "2017-07-05",
+  "html_len": 548052,
+  "signals": {
+   "shopify": true,
+   "cart": true,
+   "reviews": true,
+   "newsletter": true,
+   "bundle": true,
+   "coupon": false,
+   "returns": false,
+   "currency": true
+  },
+  "title": "Cat Trees | Cat Towers &amp; Tree Houses | Cat Tree King"
+ },
+ "catsplay.com": {
+  "registration": "2002-05-09",
+  "html_len": 162869,
+  "signals": {
+   "shopify": false,
+   "cart": true,
+   "reviews": false,
+   "newsletter": true,
+   "bundle": true,
+   "coupon": false,
+   "returns": false,
+   "currency": true
+  },
+  "title": "Cat Furniture - Expert-Curated Trees, Gyms &amp; Wall Shelves | CatsPlay.com"
+ },
+ "shop.moderncat.com": {
+  "registration": "",
+  "html_len": 582009,
+  "signals": {
+   "shopify": false,
+   "cart": true,
+   "reviews": true,
+   "newsletter": true,
+   "bundle": true,
+   "coupon": false,
+   "returns": false,
+   "currency": true
+  },
+  "title": "Cat Shop &amp; Online Cat Store | Cat Products &amp; Toys - Modern Cat"
+ },
+ "catwall.shop": {
+  "registration": "2024-04-02",
+  "html_len": 292222,
+  "signals": {
+   "shopify": false,
+   "cart": true,
+   "reviews": false,
+   "newsletter": true,
+   "bundle": true,
+   "coupon": false,
+   "returns": false,
+   "currency": true
+  },
+  "title": "Cat Wall - Home"
+ },
+ "prydepets.com": {
+  "registration": "2023-02-22",
+  "html_len": 673801,
+  "signals": {
+   "shopify": true,
+   "cart": true,
+   "reviews": true,
+   "newsletter": true,
+   "bundle": true,
+   "coupon": true,
+   "returns": true,
+   "currency": true
+  },
+  "title": "Pryde Pets | Enrichment for cats, dogs and beautiful homes"
+ },
+ "catcaveco.com": {
+  "registration": "2018-08-15",
+  "html_len": 685690,
+  "signals": {
+   "shopify": true,
+   "cart": true,
+   "reviews": true,
+   "newsletter": true,
+   "bundle": true,
+   "coupon": true,
+   "returns": false,
+   "currency": true
+  },
+  "title": "Cat Cave Co - Luxury Felted Wool Hand Made Cat Beds"
+ },
+ "feltcave.com": {
+  "registration": "2024-04-05",
+  "html_len": 162137,
+  "signals": {
+   "shopify": true,
+   "cart": true,
+   "reviews": true,
+   "newsletter": true,
+   "bundle": true,
+   "coupon": false,
+   "returns": true,
+   "currency": true
+  },
+  "title": "Feltcave Cat Caves - Handmade from Felted Wool"
+ },
+ "khpet.com": {
+  "registration": "2007-05-17",
+  "html_len": 281439,
+  "signals": {
+   "shopify": true,
+   "cart": true,
+   "reviews": false,
+   "newsletter": true,
+   "bundle": true,
+   "coupon": true,
+   "returns": false,
+   "currency": true
+  },
+  "title": "Heated, Cooled Dog Cat &amp; Pet Beds | Free Shipping | K&amp;H Pet — K&amp;H Pet Products"
+ },
+ "clawsable.com": {
+  "registration": "2022-07-14",
+  "html_len": 418496,
+  "signals": {
+   "shopify": true,
+   "cart": true,
+   "reviews": true,
+   "newsletter": true,
+   "bundle": true,
+   "coupon": false,
+   "returns": true,
+   "currency": true
+  },
+  "title": "Clawsable Heated Cat Houses - Cozy Outdoor Shelter for Strays",
+  "shopify_count": 11,
+  "matched_products": 7,
+  "price_median": 99.27,
+  "price_min": 81.16,
+  "price_max": 119.99
+ },
+ "bedsurehome.com": {
+  "registration": "2019-09-09",
+  "html_len": 1199692,
+  "signals": {
+   "shopify": true,
+   "cart": true,
+   "reviews": true,
+   "newsletter": true,
+   "bundle": true,
+   "coupon": false,
+   "returns": false,
+   "currency": true
+  },
+  "title": "Bedsure | Blankets, Sheets, Comforters &amp; Heated Throws"
+ },
+ "catiospaces.com": {
+  "registration": "2013-08-05",
+  "html_len": 0,
+  "signals": {},
+  "title": ""
+ },
+ "catbitats.com": {
+  "registration": "2011-03-13",
+  "html_len": 241192,
+  "signals": {
+   "shopify": false,
+   "cart": true,
+   "reviews": false,
+   "newsletter": false,
+   "bundle": true,
+   "coupon": false,
+   "returns": false,
+   "currency": true
+  },
+  "title": "Catio Outdoor Cat Enclosures | Cat Runs by Catbitats"
+ },
+ "catioandco.com": {
+  "registration": "2026-10-07",
+  "html_len": 946779,
+  "signals": {
+   "shopify": true,
+   "cart": true,
+   "reviews": true,
+   "newsletter": true,
+   "bundle": true,
+   "coupon": true,
+   "returns": true,
+   "currency": true
+  },
+  "title": "Catio &amp; Co. | Catios, Cat Enclosures &amp; Cat Wall Furniture"
+ },
+ "thecatiocompany.com": {
+  "registration": "2023-06-18",
+  "html_len": 1199744,
+  "signals": {
+   "shopify": false,
+   "cart": false,
+   "reviews": false,
+   "newsletter": false,
+   "bundle": true,
+   "coupon": false,
+   "returns": false,
+   "currency": true
+  },
+  "title": "The Catio Company | Custom Catios in Portland &amp; Vancouver | DIY Catio Plans"
+ },
+ "cozycatfurniture.com": {
+  "registration": "2003-10-11",
+  "html_len": 628018,
+  "signals": {
+   "shopify": false,
+   "cart": true,
+   "reviews": false,
+   "newsletter": true,
+   "bundle": false,
+   "coupon": false,
+   "returns": true,
+   "currency": true
+  },
+  "title": "Beautiful Cat Furniture for Cats of Any Size and Age"
+ },
+ "catastrophiccreations.com": {
+  "registration": "2013-12-13",
+  "html_len": 0,
+  "signals": {
+   "shopify": false,
+   "cart": false,
+   "reviews": false,
+   "newsletter": false,
+   "coupon": false,
+   "returns": false,
+   "currency": false
+  },
+  "title": ""
+ },
+ "houseofmeows.com": {
+  "registration": "2021-12-26",
+  "html_len": 573978,
+  "signals": {
+   "shopify": true,
+   "cart": true,
+   "reviews": true,
+   "newsletter": true,
+   "coupon": false,
+   "returns": true,
+   "currency": true
+  },
+  "title": "House of Meows"
+ },
+ "felinefancy.co.uk": {
+  "registration": "2023-11-11",
+  "html_len": 401499,
+  "signals": {
+   "shopify": true,
+   "cart": true,
+   "reviews": true,
+   "newsletter": true,
+   "coupon": false,
+   "returns": true,
+   "currency": true
+  },
+  "title": "Cat Gifts &amp; Gifts for Cat Lovers UK | Feline Fancy"
+ }
+}
