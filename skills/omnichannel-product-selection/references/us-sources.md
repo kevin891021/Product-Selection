@@ -12,9 +12,21 @@
 
 ## 二、平台 A：亚马逊榜单（amazon.com）
 
-**入口**：Best Sellers（`/gp/bestsellers/<类目>` 或 `/zgbs/<类目>`）、Movers & Shakers（`/gp/movers-and-shakers/<类目>`）、New Releases、Most Wished For、Gift Ideas。按用户品类选对应类目节点，记录类目路径与榜单名。
+**入口（美国站前台五大榜单，2027-01-02 用户给定）**：
 
-**采集字段**：日期、产品名、品牌、品类、平台、价格 USD（促销价与原价并列）、`bought in past month` 徽标原文（如 `500+ bought in past month`）、评分、评论数、榜单位次、ASIN、产品链接。
+| 序 | 榜单 | 入口 URL（后接类目节点） | 抓取要点 |
+|---|---|---|---|
+| 1 | Best Sellers | `https://www.amazon.com/gp/bestsellers/` | 按类目节点取 `#gridItemRoot` 商品卡（排名、标题、价格、评分、评论数、主图、ASIN、链接） |
+| 2 | New Releases | `https://www.amazon.com/gp/new-releases/` | 新品榜，多数无评论，销量靠商品页 `bought in past month` |
+| 3 | Movers & Shakers | `https://www.amazon.com/gp/movers-and-shakers/` | 飙升榜，卡片含「排名变化/销售增长」百分比，须记录原文 |
+| 4 | Most Wished For | `https://www.amazon.com/gp/most-wished-for/` | 心愿榜，销量仍需商品页徽标验证 |
+| 5 | Gift Ideas（Most Gifted） | `https://www.amazon.com/gp/most-gifted/` | 礼品榜，季节性/排名波动，须记录日期 |
+
+默认顺序 1 → 2 → 3 → 4 → 5，一次只跑一个榜单的一个品类；「榜单」列填榜单名（如 `Best Sellers`）。类目节点可在页内子类目导航（`#zg-sub-nav`）取到，顶层榜多低价耗材时按子类目节点深挖，并在批次 README 记录节点 ID 与路径。
+
+**采集字段**：日期、榜单、排名、产品名、品牌、品类、平台、价格 USD（促销价与原价并列）、`bought in past month` 徽标原文（如 `500+ bought in past month`）、评分、**评论数量**、**产品图**（主图 URL，取 `img` 的 `src`，去掉尺寸后缀或用 600px 版本）、**ASIN**（`产品身份标识`，从 `/dp/<ASIN>` 提取）、**产品关键词**（英文核心关键词，1 个主词 + 可选 1 个近义）、产品链接。
+
+**市场体量口径**：该节点 Best Sellers Top10 的 `bought in past month` 月销合计（取区间下限/中值并注明）→ `大`（≥ 5 万件/月）/ `中`（1–5 万件/月）/ `小`（< 1 万件/月）；金额体量 = 月销合计 × 均价（USD/月，估算，标「估算」）。依据写入「市场体量依据」列。
 
 **销量门槛口径**：`bought in past month` 数字 > 300 即过门槛（`500+`、`1K+` 均视为过门槛，记录原文）；`50+ bought in past month` 等 ≤300 不过门槛；商品页/榜单页无该徽标 → 无销量数据，进「销量待补」清单，不入 Excel。
 
