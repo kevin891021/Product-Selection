@@ -1,0 +1,133 @@
+{
+ "bigbarker.com": {
+  "registration": "2012-09-13",
+  "html_len": 428849,
+  "signals": {
+   "shopify": true,
+   "cart": true,
+   "reviews": true,
+   "newsletter": true,
+   "bundle": true,
+   "coupon": true,
+   "returns": true,
+   "currency": true
+  },
+  "title": "Better Sleep for All Dogs | Barker Beds"
+ },
+ "znoozbeds.com": {
+  "registration": "2023-04-06",
+  "html_len": 772796,
+  "signals": {
+   "shopify": true,
+   "cart": true,
+   "reviews": true,
+   "newsletter": true,
+   "bundle": true,
+   "coupon": true,
+   "returns": true,
+   "currency": true
+  },
+  "title": "Orthopedic Dog Beds for Large, Senior &amp; Small Dogs | ZNOOZ"
+ },
+ "orthopets.com": {
+  "registration": "",
+  "html_len": 1199744,
+  "signals": {
+   "shopify": true,
+   "cart": true,
+   "reviews": false,
+   "newsletter": false,
+   "bundle": true,
+   "coupon": false,
+   "returns": false,
+   "currency": true
+  },
+  "title": "Dog Wheelchairs, Braces &amp; Mobility Support | OrthoPets\n &ndash; Ortho Pets"
+ },
+ "pettherapeutics.net": {
+  "registration": "",
+  "html_len": 273610,
+  "signals": {
+   "shopify": false,
+   "cart": true,
+   "reviews": false,
+   "newsletter": true,
+   "bundle": true,
+   "coupon": true,
+   "returns": true,
+   "currency": true
+  },
+  "title": "PetTherapeutics™ | Orthopedic &amp; Chew-Proof Dog Beds"
+ },
+ "pawpedics.com.au": {
+  "registration": "",
+  "html_len": 326905,
+  "signals": {
+   "shopify": true,
+   "cart": true,
+   "reviews": true,
+   "newsletter": true,
+   "bundle": true,
+   "coupon": false,
+   "returns": true,
+   "currency": true
+  },
+  "title": "Orthopedic Dog Beds | Pawpedics"
+ },
+ "risingstarcrates.com": {
+  "registration": "2013-05-05",
+  "html_len": 0,
+  "signals": {},
+  "title": ""
+ },
+ "impactdogcrates.com": {
+  "registration": "2016-09-28",
+  "html_len": 1199158,
+  "signals": {
+   "shopify": true,
+   "cart": true,
+   "reviews": false,
+   "newsletter": false,
+   "bundle": true,
+   "coupon": false,
+   "returns": true,
+   "currency": true
+  },
+  "title": "Impact Dog Crates | Heavy Duty Dog Crates &amp; Kennels"
+ },
+ "4knines.com": {
+  "registration": "2013-04-26",
+  "html_len": 545202,
+  "signals": {
+   "shopify": true,
+   "cart": true,
+   "reviews": true,
+   "newsletter": true,
+   "bundle": true,
+   "coupon": true,
+   "returns": true,
+   "currency": true
+  },
+  "title": "Best Car Seat Covers for Dogs, Cargo Liners and Accessories &ndash; 4Knines®",
+  "shopify_count": 45,
+  "matched_products": 34,
+  "price_median": 89.99,
+  "price_min": 13.99,
+  "price_max": 189.99
+ },
+ "bellanpal.com": {
+  "registration": "2021-05-20",
+  "html_len": 624175,
+  "signals": {
+   "shopify": true,
+   "cart": true,
+   "reviews": true,
+   "newsletter": true,
+   "bundle": true,
+   "coupon": true,
+   "returns": true,
+   "currency": true
+  },
+  "title": "Bella &amp; Pal | Stylish Pet Essentials for Dogs and Cats"
+ }
+}
