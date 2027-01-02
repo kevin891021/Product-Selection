@@ -1,0 +1,292 @@
+{
+ "air-scent.com": {
+  "registration": "1996-06-27",
+  "html_len": 0,
+  "signals": {},
+  "title": ""
+ },
+ "aromaretail.com": {
+  "registration": "2016-09-15",
+  "html_len": 633168,
+  "signals": {
+   "shopify": true,
+   "cart": true,
+   "reviews": true,
+   "newsletter": true,
+   "bundle": true,
+   "coupon": false,
+   "returns": true,
+   "currency": true
+  },
+  "title": "Aroma Retail | Commercial Scent Solutions &amp; Fragrance Oils"
+ },
+ "themagicscent.com": {
+  "registration": "2014-05-20",
+  "html_len": 650585,
+  "signals": {
+   "shopify": true,
+   "cart": true,
+   "reviews": true,
+   "newsletter": true,
+   "bundle": true,
+   "coupon": false,
+   "returns": false,
+   "currency": true
+  },
+  "title": "The Magic Scent | Hotel-Inspired Home Fragrance &amp; Diffusers"
+ },
+ "vinevida.com": {
+  "registration": "2019-12-06",
+  "html_len": 898988,
+  "signals": {
+   "shopify": true,
+   "cart": true,
+   "reviews": false,
+   "newsletter": true,
+   "bundle": true,
+   "coupon": true,
+   "returns": false,
+   "currency": true
+  },
+  "title": "VINEVIDA | 100% Pure &amp; Natural Ingredients"
+ },
+ "hotelcollection.com": {
+  "registration": "2003-04-15",
+  "html_len": 1199736,
+  "signals": {
+   "shopify": true,
+   "cart": true,
+   "reviews": true,
+   "newsletter": true,
+   "bundle": true,
+   "coupon": true,
+   "returns": false,
+   "currency": true
+  },
+  "title": "Luxury Hotel Scents &amp; Lifestyle Products | Hotel Collection"
+ },
+ "airversa.com": {
+  "registration": "2021-09-13",
+  "html_len": 612694,
+  "signals": {
+   "shopify": true,
+   "cart": true,
+   "reviews": false,
+   "newsletter": true,
+   "bundle": true,
+   "coupon": true,
+   "returns": true,
+   "currency": true
+  },
+  "title": "AIRVERSA: Buy Smart Waterless Diffusers, Air Purifiers and Humidifiers"
+ },
+ "scentiment.com": {
+  "registration": "2004-06-03",
+  "html_len": 607427,
+  "signals": {
+   "shopify": true,
+   "cart": true,
+   "reviews": false,
+   "newsletter": true,
+   "bundle": true,
+   "coupon": true,
+   "returns": true,
+   "currency": true
+  },
+  "title": "Scent Diffusers, Oils, Air Fresheners For Home &amp; Office &ndash; Scentiment"
+ },
+ "diffuserworld.com": {
+  "registration": "2003-04-30",
+  "html_len": 277864,
+  "signals": {
+   "shopify": false,
+   "cart": true,
+   "reviews": false,
+   "newsletter": true,
+   "bundle": true,
+   "coupon": false,
+   "returns": false,
+   "currency": false
+  },
+  "title": "Atomizing Diffusers &amp; Essential Oils | Waterless Cold Diffusion | Diffuser World"
+ },
+ "aroma-planet.com": {
+  "registration": "2016-02-20",
+  "html_len": 0,
+  "signals": {},
+  "title": ""
+ },
+ "nestnewyork.com": {
+  "registration": "2017-03-03",
+  "html_len": 637770,
+  "signals": {
+   "shopify": true,
+   "cart": true,
+   "reviews": true,
+   "newsletter": true,
+   "bundle": true,
+   "coupon": false,
+   "returns": true,
+   "currency": true
+  },
+  "title": "NEST NEW YORK | Shop Home Fragrance, Candles, Diffusers &amp; Perfumes"
+ },
+ "diptyqueparis.com": {
+  "registration": "2001-04-17",
+  "html_len": 1198870,
+  "signals": {
+   "shopify": true,
+   "cart": true,
+   "reviews": false,
+   "newsletter": true,
+   "bundle": true,
+   "coupon": true,
+   "returns": false,
+   "currency": true
+  },
+  "title": "Diptyque Paris | Site Officiel | Parfums, bougies parfumées, soins du corps"
+ },
+ "voluspa.com": {
+  "registration": "2000-09-06",
+  "html_len": 1199908,
+  "signals": {
+   "shopify": true,
+   "cart": true,
+   "reviews": true,
+   "newsletter": true,
+   "bundle": true,
+   "coupon": true,
+   "returns": false,
+   "currency": true
+  },
+  "title": "Voluspa® | Handcrafted Scented Candles, Oil Diffusers &amp; More"
+ },
+ "pura.com": {
+  "registration": "1995-08-25",
+  "html_len": 635781,
+  "signals": {
+   "shopify": true,
+   "cart": true,
+   "reviews": true,
+   "newsletter": true,
+   "bundle": true,
+   "coupon": false,
+   "returns": false,
+   "currency": true
+  },
+  "title": "Pura — Discover Your Signature Scent"
+ },
+ "capriblue.com": {
+  "registration": "2025-03-28",
+  "html_len": 0,
+  "signals": {},
+  "title": ""
+ },
+ "thymes.com": {
+  "registration": "1996-02-11",
+  "html_len": 1102413,
+  "signals": {
+   "shopify": true,
+   "cart": true,
+   "reviews": true,
+   "newsletter": true,
+   "bundle": true,
+   "coupon": false,
+   "returns": false,
+   "currency": true
+  },
+  "title": "Welcome to Thymes | Candles and Fragrance Inspired by Nature"
+ },
+ "yankeecandle.com": {
+  "registration": "1996-04-22",
+  "html_len": 0,
+  "signals": {},
+  "title": ""
+ },
+ "dedcool.com": {
+  "registration": "2015-09-25",
+  "html_len": 916955,
+  "signals": {
+   "shopify": true,
+   "cart": true,
+   "reviews": true,
+   "newsletter": true,
+   "bundle": true,
+   "coupon": false,
+   "returns": false,
+   "currency": true
+  },
+  "title": "Scents to Live In &ndash; DedCool"
+ },
+ "homecourt.co": {
+  "registration": "",
+  "html_len": 419264,
+  "signals": {
+   "shopify": true,
+   "cart": true,
+   "reviews": true,
+   "newsletter": true,
+   "bundle": true,
+   "coupon": true,
+   "returns": false,
+   "currency": true
+  },
+  "title": "Homecourt | The Beauty of Homecare"
+ },
+ "maisonberger.com": {
+  "registration": "2009-01-09",
+  "html_len": 0,
+  "signals": {},
+  "title": ""
+ },
+ "honeycandlesusa.com": {
+  "signals": {
+   "shopify": true,
+   "cart": true,
+   "reviews": true,
+   "nl": true,
+   "coupon": false,
+   "returns": false,
+   "currency": true
+  },
+  "html_len": 364140,
+  "title": "Honey Candles USA Shop",
+  "registration": "2018-11-13"
+ },
+ "namastehomeproducts.com": {
+  "signals": {
+   "shopify": false,
+   "cart": true,
+   "reviews": false,
+   "nl": true,
+   "coupon": false,
+   "returns": false,
+   "currency": true
+  },
+  "html_len": 340626,
+  "title": "Namaste Home | Crystal Candles &amp; Gifts Made near Boulder, CO",
+  "registration": "2020-01-30"
+ },
+ "bigdipperwaxworks.com": {
+  "signals": {
+   "shopify": false,
+   "cart": true,
+   "reviews": true,
+   "nl": true,
+   "coupon": false,
+   "returns": false,
+   "currency": true
+  },
+  "html_len": 365435,
+  "title": "Big Dipper Wax Works | Handcrafted Beeswax Candles"
+ },
+ "bluecornbeeswax.com": {
+  "signals": {},
+  "html_len": 0,
+  "title": ""
+ },
+ "maison-berger.com": {
+  "registration": "2017-10-26",
+  "note": "品牌官网（搜索结果显示为官方站），品牌 1898 年创立"
+ }
+}
